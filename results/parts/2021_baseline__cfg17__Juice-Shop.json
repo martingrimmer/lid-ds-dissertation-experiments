@@ -1,0 +1,25 @@
+[
+  {
+    "false_positives": 71855,
+    "true_positives": 675261,
+    "true_negatives": 707613177,
+    "false_negatives": 35524158,
+    "correct_alarm_count": 75,
+    "exploit_count": 121,
+    "detection_rate": 0.6198347107438017,
+    "consecutive_false_positives_normal": 8,
+    "consecutive_false_positives_exploits": 0,
+    "recall": 0.6198347107438017,
+    "precision_with_cfa": 0.9036144578313253,
+    "precision_with_syscalls": 0.0010426803837063812,
+    "f1_cfa": 0.7352941176470589,
+    "scenario": "Juice-Shop",
+    "ngram_length": 3,
+    "window_length": 10000,
+    "thread_aware": false,
+    "config_id": 17,
+    "algo": "STIDE",
+    "encoding": "-",
+    "dataset": "LID-DS-2021"
+  }
+]

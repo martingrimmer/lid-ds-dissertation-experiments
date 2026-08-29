@@ -1,0 +1,25 @@
+[
+  {
+    "false_positives": 50673,
+    "true_positives": 1789757,
+    "true_negatives": 12643549,
+    "false_negatives": 275543,
+    "correct_alarm_count": 135,
+    "exploit_count": 139,
+    "detection_rate": 0.9712230215827338,
+    "consecutive_false_positives_normal": 8,
+    "consecutive_false_positives_exploits": 0,
+    "recall": 0.9712230215827338,
+    "precision_with_cfa": 0.9440559440559441,
+    "precision_with_syscalls": 0.0026570618800188946,
+    "f1_cfa": 0.9574468085106383,
+    "scenario": "Bruteforce_CWE-307",
+    "ngram_length": 3,
+    "window_length": 10000,
+    "thread_aware": false,
+    "config_id": 17,
+    "algo": "STIDE",
+    "encoding": "-",
+    "dataset": "LID-DS-2021"
+  }
+]

@@ -1,0 +1,1281 @@
+
+############################################################
+# ABLATION — 15 TI-configs × 10 scenarios × 5 seeds = 750 runs
+############################################################
+
+No baseline results — computing seed=None reference
+[2026-03-26 20:01:57] POOL_START total=70 pending=70 skipped=0 max_concurrent=8
+[2026-03-26 20:01:59] START scenario=EPS_CWE-434 configs=[1, 9] seed=None
+[20:01:59] [EPS_CWE-434] start (23.0 GB)
+[20:01:59] [EPS_CWE-434] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[20:01:59] [EPS_CWE-434] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[20:12:10] [EPS_CWE-434] train done (611.2s)
+[20:36:14] [EPS_CWE-434] detect done (1443.6s, 821 recordings)
+[2026-03-26 20:36:14] RESULT scenario=EPS_CWE-434 cfg=1 dr=1.0000 cfp=6399 f1=0.0300
+[2026-03-26 20:36:14] RESULT scenario=EPS_CWE-434 cfg=9 dr=1.0000 cfp=14 f1=0.9340
+[2026-03-26 20:36:14] DONE scenario=EPS_CWE-434 duration_s=2054.9 n_results=2
+[2026-03-26 20:36:14] PROGRESS completed=1/70 ok=1 failed=0 oom=0
+[2026-03-26 20:01:59] START scenario=ZipSlip configs=[3] seed=None
+[20:01:59] [ZipSlip] start (45.0 GB)
+[20:01:59] [ZipSlip] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[20:15:08] [ZipSlip] train done (789.0s)
+[20:40:17] [ZipSlip] detect done (1508.6s, 813 recordings)
+[2026-03-26 20:40:17] RESULT scenario=ZipSlip cfg=3 dr=0.0102 cfp=5 f1=0.0192
+[2026-03-26 20:40:17] DONE scenario=ZipSlip duration_s=2297.8 n_results=1
+[2026-03-26 20:40:17] PROGRESS completed=2/70 ok=2 failed=0 oom=0
+[2026-03-26 20:40:19] START scenario=EPS_CWE-434 configs=[3] seed=None
+[20:40:19] [EPS_CWE-434] start (23.0 GB)
+[20:40:19] [EPS_CWE-434] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[20:46:41] [EPS_CWE-434] train done (381.2s)
+[20:58:54] [EPS_CWE-434] detect done (733.4s, 821 recordings)
+[2026-03-26 20:58:54] RESULT scenario=EPS_CWE-434 cfg=3 dr=1.0000 cfp=9 f1=0.9565
+[2026-03-26 20:58:54] DONE scenario=EPS_CWE-434 duration_s=1114.8 n_results=1
+[2026-03-26 20:58:54] PROGRESS completed=3/70 ok=3 failed=0 oom=0
+[2026-03-26 20:36:16] START scenario=EPS_CWE-434 configs=[2, 8, 11] seed=None
+[20:36:16] [EPS_CWE-434] start (23.0 GB)
+[20:36:16] [EPS_CWE-434] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[20:36:16] [EPS_CWE-434] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[20:36:16] [EPS_CWE-434] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[20:42:51] [EPS_CWE-434] train done (394.9s)
+[21:12:05] [EPS_CWE-434] detect done (1753.6s, 821 recordings)
+[2026-03-26 21:12:05] RESULT scenario=EPS_CWE-434 cfg=2 dr=1.0000 cfp=1005 f1=0.1646
+[2026-03-26 21:12:05] RESULT scenario=EPS_CWE-434 cfg=8 dr=1.0000 cfp=81 f1=0.7097
+[2026-03-26 21:12:05] RESULT scenario=EPS_CWE-434 cfg=11 dr=1.0000 cfp=10 f1=0.9519
+[2026-03-26 21:12:05] DONE scenario=EPS_CWE-434 duration_s=2148.6 n_results=3
+[2026-03-26 21:12:06] PROGRESS completed=4/70 ok=4 failed=0 oom=0
+[2026-03-26 20:01:59] START scenario=ZipSlip configs=[1, 9] seed=None
+[20:01:59] [ZipSlip] start (45.0 GB)
+[20:01:59] [ZipSlip] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[20:01:59] [ZipSlip] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[20:23:03] [ZipSlip] train done (1263.5s)
+[21:12:51] [ZipSlip] detect done (2988.5s, 813 recordings)
+[2026-03-26 21:12:51] RESULT scenario=ZipSlip cfg=1 dr=1.0000 cfp=148 f1=0.5698
+[2026-03-26 21:12:51] RESULT scenario=ZipSlip cfg=9 dr=0.2653 cfp=0 f1=0.4194
+[2026-03-26 21:12:51] DONE scenario=ZipSlip duration_s=4252.1 n_results=2
+[2026-03-26 21:12:52] PROGRESS completed=5/70 ok=5 failed=0 oom=0
+[2026-03-26 20:01:59] START scenario=ZipSlip configs=[2, 8, 11] seed=None
+[20:01:59] [ZipSlip] start (45.0 GB)
+[20:01:59] [ZipSlip] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[20:01:59] [ZipSlip] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[20:01:59] [ZipSlip] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[20:15:38] [ZipSlip] train done (819.1s)
+[21:15:37] [ZipSlip] detect done (3598.8s, 813 recordings)
+[2026-03-26 21:15:37] RESULT scenario=ZipSlip cfg=2 dr=1.0000 cfp=0 f1=1.0000
+[2026-03-26 21:15:37] RESULT scenario=ZipSlip cfg=8 dr=1.0000 cfp=0 f1=1.0000
+[2026-03-26 21:15:37] RESULT scenario=ZipSlip cfg=11 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-26 21:15:37] DONE scenario=ZipSlip duration_s=4418.0 n_results=3
+[2026-03-26 21:15:38] PROGRESS completed=6/70 ok=6 failed=0 oom=0
+[2026-03-26 20:01:59] START scenario=ZipSlip configs=[4] seed=None
+[20:01:59] [ZipSlip] start (45.0 GB)
+[20:01:59] [ZipSlip] building config 1/1: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[20:28:26] [ZipSlip] train done (1586.6s)
+[21:46:24] [ZipSlip] detect done (4678.7s, 813 recordings)
+[2026-03-26 21:46:24] RESULT scenario=ZipSlip cfg=4 dr=0.0000 cfp=11 f1=0.0000
+[2026-03-26 21:46:24] DONE scenario=ZipSlip duration_s=6265.5 n_results=1
+[2026-03-26 21:46:25] PROGRESS completed=7/70 ok=7 failed=0 oom=0
+[2026-03-26 20:58:57] START scenario=EPS_CWE-434 configs=[4] seed=None
+[20:58:57] [EPS_CWE-434] start (23.0 GB)
+[20:58:57] [EPS_CWE-434] building config 1/1: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[21:11:06] [EPS_CWE-434] train done (729.2s)
+[21:46:49] [EPS_CWE-434] detect done (2142.9s, 821 recordings)
+[2026-03-26 21:46:49] RESULT scenario=EPS_CWE-434 cfg=4 dr=0.0000 cfp=1 f1=0.0000
+[2026-03-26 21:46:49] DONE scenario=EPS_CWE-434 duration_s=2872.2 n_results=1
+[2026-03-26 21:46:49] PROGRESS completed=8/70 ok=8 failed=0 oom=0
+[2026-03-26 21:46:28] START scenario=SQL_Injection_CWE-89 configs=[1, 9] seed=None
+[21:46:28] [SQL_Injection_CWE-89] start (4.2 GB)
+[21:46:28] [SQL_Injection_CWE-89] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[21:46:28] [SQL_Injection_CWE-89] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[21:48:11] [SQL_Injection_CWE-89] train done (102.9s)
+[21:53:05] [SQL_Injection_CWE-89] detect done (294.2s, 828 recordings)
+[2026-03-26 21:53:05] RESULT scenario=SQL_Injection_CWE-89 cfg=1 dr=1.0000 cfp=6219 f1=0.0312
+[2026-03-26 21:53:05] RESULT scenario=SQL_Injection_CWE-89 cfg=9 dr=1.0000 cfp=105 f1=0.6557
+[2026-03-26 21:53:05] DONE scenario=SQL_Injection_CWE-89 duration_s=397.2 n_results=2
+[2026-03-26 21:53:06] PROGRESS completed=9/70 ok=9 failed=0 oom=0
+[2026-03-26 21:46:51] START scenario=SQL_Injection_CWE-89 configs=[2, 8, 11] seed=None
+[21:46:51] [SQL_Injection_CWE-89] start (4.2 GB)
+[21:46:51] [SQL_Injection_CWE-89] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[21:46:51] [SQL_Injection_CWE-89] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[21:46:51] [SQL_Injection_CWE-89] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[21:47:58] [SQL_Injection_CWE-89] train done (66.4s)
+[21:53:58] [SQL_Injection_CWE-89] detect done (360.3s, 828 recordings)
+[2026-03-26 21:53:58] RESULT scenario=SQL_Injection_CWE-89 cfg=2 dr=1.0000 cfp=5030 f1=0.0382
+[2026-03-26 21:53:58] RESULT scenario=SQL_Injection_CWE-89 cfg=8 dr=1.0000 cfp=1119 f1=0.1516
+[2026-03-26 21:53:58] RESULT scenario=SQL_Injection_CWE-89 cfg=11 dr=1.0000 cfp=158 f1=0.5587
+[2026-03-26 21:53:58] DONE scenario=SQL_Injection_CWE-89 duration_s=426.7 n_results=3
+[2026-03-26 21:53:59] PROGRESS completed=10/70 ok=10 failed=0 oom=0
+[2026-03-26 21:53:08] START scenario=SQL_Injection_CWE-89 configs=[3] seed=None
+[21:53:08] [SQL_Injection_CWE-89] start (4.2 GB)
+[21:53:08] [SQL_Injection_CWE-89] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[21:54:13] [SQL_Injection_CWE-89] train done (64.8s)
+[21:56:36] [SQL_Injection_CWE-89] detect done (143.1s, 828 recordings)
+[2026-03-26 21:56:36] RESULT scenario=SQL_Injection_CWE-89 cfg=3 dr=1.0000 cfp=130 f1=0.6061
+[2026-03-26 21:56:36] DONE scenario=SQL_Injection_CWE-89 duration_s=208.1 n_results=1
+[2026-03-26 21:56:36] PROGRESS completed=11/70 ok=11 failed=0 oom=0
+[2026-03-26 21:54:01] START scenario=SQL_Injection_CWE-89 configs=[4] seed=None
+[21:54:01] [SQL_Injection_CWE-89] start (4.2 GB)
+[21:54:01] [SQL_Injection_CWE-89] building config 1/1: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[21:56:05] [SQL_Injection_CWE-89] train done (124.7s)
+[22:03:03] [SQL_Injection_CWE-89] detect done (417.3s, 828 recordings)
+[2026-03-26 22:03:03] RESULT scenario=SQL_Injection_CWE-89 cfg=4 dr=1.0000 cfp=3 f1=0.9852
+[2026-03-26 22:03:03] DONE scenario=SQL_Injection_CWE-89 duration_s=542.0 n_results=1
+[2026-03-26 22:03:03] PROGRESS completed=12/70 ok=12 failed=0 oom=0
+[2026-03-26 21:56:39] START scenario=SQL_Injection_CWE-89 configs=[5, 10, 13] seed=None
+[21:56:39] [SQL_Injection_CWE-89] start (4.2 GB)
+[21:56:39] [SQL_Injection_CWE-89] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True}
+[21:56:39] [SQL_Injection_CWE-89] building config 2/3: {'ngram_length': 5, 'window_length': 1, 'thread_aware': True}
+[21:56:39] [SQL_Injection_CWE-89] building config 3/3: {'ngram_length': 7, 'window_length': 100, 'thread_aware': True}
+[22:03:50] [SQL_Injection_CWE-89] train done (431.3s)
+[22:25:44] [SQL_Injection_CWE-89] detect done (1314.5s, 828 recordings)
+[2026-03-26 22:25:44] RESULT scenario=SQL_Injection_CWE-89 cfg=5 dr=1.0000 cfp=3 f1=0.9852
+[2026-03-26 22:25:44] RESULT scenario=SQL_Injection_CWE-89 cfg=10 dr=1.0000 cfp=22 f1=0.9009
+[2026-03-26 22:25:44] RESULT scenario=SQL_Injection_CWE-89 cfg=13 dr=1.0000 cfp=70299 f1=0.0028
+[2026-03-26 22:25:44] DONE scenario=SQL_Injection_CWE-89 duration_s=1745.9 n_results=3
+[2026-03-26 22:25:45] PROGRESS completed=13/70 ok=13 failed=0 oom=0
+[2026-03-26 21:15:40] START scenario=EPS_CWE-434 configs=[7, 14, 15] seed=None
+[21:15:40] [EPS_CWE-434] start (23.0 GB)
+[21:15:40] [EPS_CWE-434] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 5}
+[21:15:40] [EPS_CWE-434] building config 2/3: {'ngram_length': 3, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[21:15:40] [EPS_CWE-434] building config 3/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[21:47:04] [EPS_CWE-434] train done (1884.1s)
+[22:37:18] [EPS_CWE-434] detect done (3013.7s, 821 recordings)
+[2026-03-26 22:37:18] RESULT scenario=EPS_CWE-434 cfg=7 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-26 22:37:18] RESULT scenario=EPS_CWE-434 cfg=14 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-26 22:37:18] RESULT scenario=EPS_CWE-434 cfg=15 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-26 22:37:18] DONE scenario=EPS_CWE-434 duration_s=4897.9 n_results=3
+[2026-03-26 22:37:18] PROGRESS completed=14/70 ok=14 failed=0 oom=0
+[2026-03-26 22:25:47] START scenario=SQL_Injection_CWE-89 configs=[7, 14, 15] seed=None
+[22:25:47] [SQL_Injection_CWE-89] start (4.2 GB)
+[22:25:47] [SQL_Injection_CWE-89] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 5}
+[22:25:47] [SQL_Injection_CWE-89] building config 2/3: {'ngram_length': 3, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[22:25:47] [SQL_Injection_CWE-89] building config 3/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[22:30:39] [SQL_Injection_CWE-89] train done (291.4s)
+[22:43:07] [SQL_Injection_CWE-89] detect done (747.9s, 828 recordings)
+[2026-03-26 22:43:07] RESULT scenario=SQL_Injection_CWE-89 cfg=7 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-26 22:43:07] RESULT scenario=SQL_Injection_CWE-89 cfg=14 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-26 22:43:07] RESULT scenario=SQL_Injection_CWE-89 cfg=15 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-26 22:43:07] DONE scenario=SQL_Injection_CWE-89 duration_s=1039.4 n_results=3
+[2026-03-26 22:43:07] PROGRESS completed=15/70 ok=15 failed=0 oom=0
+[2026-03-26 22:37:20] START scenario=PHP_CWE-434 configs=[1, 9] seed=None
+[22:37:20] [PHP_CWE-434] start (3.9 GB)
+[22:37:20] [PHP_CWE-434] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[22:37:20] [PHP_CWE-434] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[22:39:08] [PHP_CWE-434] train done (107.4s)
+[22:43:45] [PHP_CWE-434] detect done (277.5s, 862 recordings)
+[2026-03-26 22:43:45] RESULT scenario=PHP_CWE-434 cfg=1 dr=1.0000 cfp=497 f1=0.2930
+[2026-03-26 22:43:45] RESULT scenario=PHP_CWE-434 cfg=9 dr=1.0000 cfp=0 f1=1.0000
+[2026-03-26 22:43:45] DONE scenario=PHP_CWE-434 duration_s=385.0 n_results=2
+[2026-03-26 22:43:46] PROGRESS completed=16/70 ok=16 failed=0 oom=0
+[2026-03-26 22:43:48] START scenario=PHP_CWE-434 configs=[3] seed=None
+[22:43:48] [PHP_CWE-434] start (3.9 GB)
+[22:43:48] [PHP_CWE-434] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[22:44:56] [PHP_CWE-434] train done (68.2s)
+[22:47:10] [PHP_CWE-434] detect done (134.2s, 862 recordings)
+[2026-03-26 22:47:10] RESULT scenario=PHP_CWE-434 cfg=3 dr=1.0000 cfp=61 f1=0.7715
+[2026-03-26 22:47:10] DONE scenario=PHP_CWE-434 duration_s=202.5 n_results=1
+[2026-03-26 22:47:11] PROGRESS completed=17/70 ok=17 failed=0 oom=0
+[2026-03-26 22:43:10] START scenario=PHP_CWE-434 configs=[2, 8, 11] seed=None
+[22:43:10] [PHP_CWE-434] start (3.9 GB)
+[22:43:10] [PHP_CWE-434] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[22:43:10] [PHP_CWE-434] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[22:43:10] [PHP_CWE-434] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[22:44:18] [PHP_CWE-434] train done (68.5s)
+[22:49:54] [PHP_CWE-434] detect done (336.3s, 862 recordings)
+[2026-03-26 22:49:54] RESULT scenario=PHP_CWE-434 cfg=2 dr=1.0000 cfp=1063 f1=0.1623
+[2026-03-26 22:49:54] RESULT scenario=PHP_CWE-434 cfg=8 dr=1.0000 cfp=201 f1=0.5061
+[2026-03-26 22:49:54] RESULT scenario=PHP_CWE-434 cfg=11 dr=1.0000 cfp=64 f1=0.7630
+[2026-03-26 22:49:54] DONE scenario=PHP_CWE-434 duration_s=404.8 n_results=3
+[2026-03-26 22:49:55] PROGRESS completed=18/70 ok=18 failed=0 oom=0
+[2026-03-26 22:03:05] START scenario=SQL_Injection_CWE-89 configs=[6, 12] seed=None
+[22:03:05] [SQL_Injection_CWE-89] start (4.2 GB)
+[22:03:05] [SQL_Injection_CWE-89] building config 1/2: {'ngram_length': 22, 'window_length': 10, 'thread_aware': True}
+[22:03:05] [SQL_Injection_CWE-89] building config 2/2: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[22:18:02] [SQL_Injection_CWE-89] train done (897.0s)
+[22:52:00] [SQL_Injection_CWE-89] detect done (2037.7s, 828 recordings)
+[2026-03-26 22:52:00] RESULT scenario=SQL_Injection_CWE-89 cfg=6 dr=1.0000 cfp=37 f1=0.8439
+[2026-03-26 22:52:00] RESULT scenario=SQL_Injection_CWE-89 cfg=12 dr=1.0000 cfp=0 f1=1.0000
+[2026-03-26 22:52:00] DONE scenario=SQL_Injection_CWE-89 duration_s=2934.9 n_results=2
+[2026-03-26 22:52:01] PROGRESS completed=19/70 ok=19 failed=0 oom=0
+[2026-03-26 22:47:13] START scenario=PHP_CWE-434 configs=[4] seed=None
+[22:47:13] [PHP_CWE-434] start (3.9 GB)
+[22:47:13] [PHP_CWE-434] building config 1/1: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[22:49:31] [PHP_CWE-434] train done (138.1s)
+[22:56:39] [PHP_CWE-434] detect done (427.9s, 862 recordings)
+[2026-03-26 22:56:39] RESULT scenario=PHP_CWE-434 cfg=4 dr=1.0000 cfp=160 f1=0.5628
+[2026-03-26 22:56:39] DONE scenario=PHP_CWE-434 duration_s=566.1 n_results=1
+[2026-03-26 22:56:40] PROGRESS completed=20/70 ok=20 failed=0 oom=0
+[2026-03-26 22:56:42] START scenario=PHP_CWE-434 configs=[7, 14, 15] seed=None
+[22:56:42] [PHP_CWE-434] start (3.9 GB)
+[22:56:42] [PHP_CWE-434] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 5}
+[22:56:42] [PHP_CWE-434] building config 2/3: {'ngram_length': 3, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[22:56:42] [PHP_CWE-434] building config 3/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[23:02:03] [PHP_CWE-434] train done (321.0s)
+[23:14:25] [PHP_CWE-434] detect done (742.2s, 862 recordings)
+[2026-03-26 23:14:25] RESULT scenario=PHP_CWE-434 cfg=7 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-26 23:14:25] RESULT scenario=PHP_CWE-434 cfg=14 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-26 23:14:25] RESULT scenario=PHP_CWE-434 cfg=15 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-26 23:14:25] DONE scenario=PHP_CWE-434 duration_s=1063.3 n_results=3
+[2026-03-26 23:14:26] PROGRESS completed=21/70 ok=21 failed=0 oom=0
+[2026-03-26 21:12:08] START scenario=EPS_CWE-434 configs=[5, 10, 13] seed=None
+[21:12:08] [EPS_CWE-434] start (23.0 GB)
+[21:12:08] [EPS_CWE-434] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True}
+[21:12:08] [EPS_CWE-434] building config 2/3: {'ngram_length': 5, 'window_length': 1, 'thread_aware': True}
+[21:12:08] [EPS_CWE-434] building config 3/3: {'ngram_length': 7, 'window_length': 100, 'thread_aware': True}
+[21:49:43] [EPS_CWE-434] train done (2255.7s)
+[23:17:09] [EPS_CWE-434] detect done (5246.0s, 821 recordings)
+[2026-03-26 23:17:09] RESULT scenario=EPS_CWE-434 cfg=5 dr=1.0000 cfp=5 f1=0.9754
+[2026-03-26 23:17:09] RESULT scenario=EPS_CWE-434 cfg=10 dr=1.0000 cfp=4 f1=0.9802
+[2026-03-26 23:17:09] RESULT scenario=EPS_CWE-434 cfg=13 dr=1.0000 cfp=136362 f1=0.0014
+[2026-03-26 23:17:09] DONE scenario=EPS_CWE-434 duration_s=7501.8 n_results=3
+[2026-03-26 23:17:10] PROGRESS completed=22/70 ok=22 failed=0 oom=0
+[2026-03-26 23:14:28] START scenario=CVE-2018-3760 configs=[1, 9] seed=None
+[23:14:28] [CVE-2018-3760] start (2.7 GB)
+[23:14:29] [CVE-2018-3760] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[23:14:29] [CVE-2018-3760] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[23:15:46] [CVE-2018-3760] train done (76.8s)
+[23:19:16] [CVE-2018-3760] detect done (209.5s, 971 recordings)
+[2026-03-26 23:19:16] RESULT scenario=CVE-2018-3760 cfg=1 dr=1.0000 cfp=135 f1=0.6699
+[2026-03-26 23:19:16] RESULT scenario=CVE-2018-3760 cfg=9 dr=1.0000 cfp=1 f1=0.9964
+[2026-03-26 23:19:16] DONE scenario=CVE-2018-3760 duration_s=287.7 n_results=2
+[2026-03-26 23:19:16] PROGRESS completed=23/70 ok=23 failed=0 oom=0
+[2026-03-26 22:49:57] START scenario=PHP_CWE-434 configs=[5, 10, 13] seed=None
+[22:49:57] [PHP_CWE-434] start (3.9 GB)
+[22:49:57] [PHP_CWE-434] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True}
+[22:49:57] [PHP_CWE-434] building config 2/3: {'ngram_length': 5, 'window_length': 1, 'thread_aware': True}
+[22:49:57] [PHP_CWE-434] building config 3/3: {'ngram_length': 7, 'window_length': 100, 'thread_aware': True}
+[22:57:54] [PHP_CWE-434] train done (477.3s)
+[23:21:30] [PHP_CWE-434] detect done (1415.2s, 862 recordings)
+[2026-03-26 23:21:30] RESULT scenario=PHP_CWE-434 cfg=5 dr=1.0000 cfp=0 f1=1.0000
+[2026-03-26 23:21:30] RESULT scenario=PHP_CWE-434 cfg=10 dr=1.0000 cfp=5 f1=0.9763
+[2026-03-26 23:21:30] RESULT scenario=PHP_CWE-434 cfg=13 dr=1.0000 cfp=74577 f1=0.0028
+[2026-03-26 23:21:30] DONE scenario=PHP_CWE-434 duration_s=1892.7 n_results=3
+[2026-03-26 23:21:30] PROGRESS completed=24/70 ok=24 failed=0 oom=0
+[2026-03-26 23:19:18] START scenario=CVE-2018-3760 configs=[3] seed=None
+[23:19:18] [CVE-2018-3760] start (2.7 GB)
+[23:19:19] [CVE-2018-3760] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[23:20:09] [CVE-2018-3760] train done (49.7s)
+[23:21:56] [CVE-2018-3760] detect done (107.1s, 971 recordings)
+[2026-03-26 23:21:56] RESULT scenario=CVE-2018-3760 cfg=3 dr=1.0000 cfp=27 f1=0.9103
+[2026-03-26 23:21:56] DONE scenario=CVE-2018-3760 duration_s=157.8 n_results=1
+[2026-03-26 23:21:57] PROGRESS completed=25/70 ok=25 failed=0 oom=0
+[2026-03-26 23:17:12] START scenario=CVE-2018-3760 configs=[2, 8, 11] seed=None
+[23:17:12] [CVE-2018-3760] start (2.7 GB)
+[23:17:13] [CVE-2018-3760] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[23:17:13] [CVE-2018-3760] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[23:17:13] [CVE-2018-3760] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[23:18:05] [CVE-2018-3760] train done (51.9s)
+[23:22:29] [CVE-2018-3760] detect done (264.3s, 971 recordings)
+[2026-03-26 23:22:29] RESULT scenario=CVE-2018-3760 cfg=2 dr=1.0000 cfp=0 f1=1.0000
+[2026-03-26 23:22:29] RESULT scenario=CVE-2018-3760 cfg=8 dr=1.0000 cfp=0 f1=1.0000
+[2026-03-26 23:22:29] RESULT scenario=CVE-2018-3760 cfg=11 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-26 23:22:29] DONE scenario=CVE-2018-3760 duration_s=317.0 n_results=3
+[2026-03-26 23:22:30] PROGRESS completed=26/70 ok=26 failed=0 oom=0
+[2026-03-26 23:21:33] START scenario=CVE-2018-3760 configs=[4] seed=None
+[23:21:33] [CVE-2018-3760] start (2.7 GB)
+[23:21:33] [CVE-2018-3760] building config 1/1: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[23:22:52] [CVE-2018-3760] train done (78.9s)
+[23:26:46] [CVE-2018-3760] detect done (233.2s, 971 recordings)
+[2026-03-26 23:26:46] RESULT scenario=CVE-2018-3760 cfg=4 dr=1.0000 cfp=9 f1=0.9682
+[2026-03-26 23:26:46] DONE scenario=CVE-2018-3760 duration_s=313.3 n_results=1
+[2026-03-26 23:26:47] PROGRESS completed=27/70 ok=27 failed=0 oom=0
+[2026-03-26 23:26:49] START scenario=CVE-2018-3760 configs=[7, 14, 15] seed=None
+[23:26:49] [CVE-2018-3760] start (2.7 GB)
+[23:26:49] [CVE-2018-3760] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 5}
+[23:26:50] [CVE-2018-3760] building config 2/3: {'ngram_length': 3, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[23:26:50] [CVE-2018-3760] building config 3/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[23:30:24] [CVE-2018-3760] train done (214.1s)
+[23:38:56] [CVE-2018-3760] detect done (512.4s, 971 recordings)
+[2026-03-26 23:38:56] RESULT scenario=CVE-2018-3760 cfg=7 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-26 23:38:56] RESULT scenario=CVE-2018-3760 cfg=14 dr=1.0000 cfp=9 f1=0.9682
+[2026-03-26 23:38:56] RESULT scenario=CVE-2018-3760 cfg=15 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-26 23:38:56] DONE scenario=CVE-2018-3760 duration_s=727.4 n_results=3
+[2026-03-26 23:38:57] PROGRESS completed=28/70 ok=28 failed=0 oom=0
+[2026-03-26 23:21:59] START scenario=CVE-2018-3760 configs=[5, 10, 13] seed=None
+[23:21:59] [CVE-2018-3760] start (2.7 GB)
+[23:22:00] [CVE-2018-3760] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True}
+[23:22:00] [CVE-2018-3760] building config 2/3: {'ngram_length': 5, 'window_length': 1, 'thread_aware': True}
+[23:22:00] [CVE-2018-3760] building config 3/3: {'ngram_length': 7, 'window_length': 100, 'thread_aware': True}
+[23:26:44] [CVE-2018-3760] train done (284.2s)
+[23:39:44] [CVE-2018-3760] detect done (780.6s, 971 recordings)
+[2026-03-26 23:39:44] RESULT scenario=CVE-2018-3760 cfg=5 dr=1.0000 cfp=19 f1=0.9352
+[2026-03-26 23:39:44] RESULT scenario=CVE-2018-3760 cfg=10 dr=1.0000 cfp=0 f1=1.0000
+[2026-03-26 23:39:44] RESULT scenario=CVE-2018-3760 cfg=13 dr=1.0000 cfp=16073 f1=0.0168
+[2026-03-26 23:39:44] DONE scenario=CVE-2018-3760 duration_s=1065.6 n_results=3
+[2026-03-26 23:39:45] PROGRESS completed=29/70 ok=29 failed=0 oom=0
+[2026-03-26 23:38:59] START scenario=CVE-2019-5418 configs=[1, 9] seed=None
+[23:38:59] [CVE-2019-5418] start (2.6 GB)
+[23:39:00] [CVE-2019-5418] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[23:39:00] [CVE-2019-5418] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[23:40:22] [CVE-2019-5418] train done (82.4s)
+[23:43:33] [CVE-2019-5418] detect done (190.8s, 829 recordings)
+[2026-03-26 23:43:33] RESULT scenario=CVE-2019-5418 cfg=1 dr=1.0000 cfp=558 f1=0.2599
+[2026-03-26 23:43:33] RESULT scenario=CVE-2019-5418 cfg=9 dr=1.0000 cfp=21 f1=0.9032
+[2026-03-26 23:43:33] DONE scenario=CVE-2019-5418 duration_s=274.3 n_results=2
+[2026-03-26 23:43:34] PROGRESS completed=30/70 ok=30 failed=0 oom=0
+[2026-03-26 23:39:47] START scenario=CVE-2019-5418 configs=[2, 8, 11] seed=None
+[23:39:47] [CVE-2019-5418] start (2.6 GB)
+[23:39:48] [CVE-2019-5418] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[23:39:48] [CVE-2019-5418] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[23:39:48] [CVE-2019-5418] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[23:40:43] [CVE-2019-5418] train done (54.6s)
+[23:44:45] [CVE-2019-5418] detect done (242.4s, 829 recordings)
+[2026-03-26 23:44:45] RESULT scenario=CVE-2019-5418 cfg=2 dr=1.0000 cfp=808 f1=0.1952
+[2026-03-26 23:44:45] RESULT scenario=CVE-2019-5418 cfg=8 dr=1.0000 cfp=114 f1=0.6323
+[2026-03-26 23:44:45] RESULT scenario=CVE-2019-5418 cfg=11 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-26 23:44:45] DONE scenario=CVE-2019-5418 duration_s=297.6 n_results=3
+[2026-03-26 23:44:46] PROGRESS completed=31/70 ok=31 failed=0 oom=0
+[2026-03-26 23:43:36] START scenario=CVE-2019-5418 configs=[3] seed=None
+[23:43:36] [CVE-2019-5418] start (2.6 GB)
+[23:43:36] [CVE-2019-5418] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[23:44:29] [CVE-2019-5418] train done (52.6s)
+[23:46:06] [CVE-2019-5418] detect done (96.7s, 829 recordings)
+[2026-03-26 23:46:06] RESULT scenario=CVE-2019-5418 cfg=3 dr=1.0000 cfp=78 f1=0.7153
+[2026-03-26 23:46:06] DONE scenario=CVE-2019-5418 duration_s=150.0 n_results=1
+[2026-03-26 23:46:06] PROGRESS completed=32/70 ok=32 failed=0 oom=0
+[2026-03-26 22:52:03] START scenario=PHP_CWE-434 configs=[6, 12] seed=None
+[22:52:03] [PHP_CWE-434] start (3.9 GB)
+[22:52:03] [PHP_CWE-434] building config 1/2: {'ngram_length': 22, 'window_length': 10, 'thread_aware': True}
+[22:52:03] [PHP_CWE-434] building config 2/2: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[23:10:18] [PHP_CWE-434] train done (1095.4s)
+[23:48:44] [PHP_CWE-434] detect done (2305.2s, 862 recordings)
+[2026-03-26 23:48:44] RESULT scenario=PHP_CWE-434 cfg=6 dr=1.0000 cfp=19 f1=0.9156
+[2026-03-26 23:48:44] RESULT scenario=PHP_CWE-434 cfg=12 dr=1.0000 cfp=0 f1=1.0000
+[2026-03-26 23:48:44] DONE scenario=PHP_CWE-434 duration_s=3400.7 n_results=2
+[2026-03-26 23:48:45] PROGRESS completed=33/70 ok=33 failed=0 oom=0
+[2026-03-26 23:44:48] START scenario=CVE-2019-5418 configs=[4] seed=None
+[23:44:48] [CVE-2019-5418] start (2.6 GB)
+[23:44:48] [CVE-2019-5418] building config 1/1: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[23:46:13] [CVE-2019-5418] train done (85.2s)
+[23:49:48] [CVE-2019-5418] detect done (214.2s, 829 recordings)
+[2026-03-26 23:49:48] RESULT scenario=CVE-2019-5418 cfg=4 dr=1.0000 cfp=100 f1=0.6622
+[2026-03-26 23:49:48] DONE scenario=CVE-2019-5418 duration_s=300.2 n_results=1
+[2026-03-26 23:49:48] PROGRESS completed=34/70 ok=34 failed=0 oom=0
+[2026-03-26 23:22:32] START scenario=CVE-2018-3760 configs=[6, 12] seed=None
+[23:22:32] [CVE-2018-3760] start (2.7 GB)
+[23:22:33] [CVE-2018-3760] building config 1/2: {'ngram_length': 22, 'window_length': 10, 'thread_aware': True}
+[23:22:33] [CVE-2018-3760] building config 2/2: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[23:39:16] [CVE-2018-3760] train done (1002.8s)
+[23:56:02] [CVE-2018-3760] detect done (1006.8s, 971 recordings)
+[2026-03-26 23:56:02] RESULT scenario=CVE-2018-3760 cfg=6 dr=1.0000 cfp=100 f1=0.7326
+[2026-03-26 23:56:02] RESULT scenario=CVE-2018-3760 cfg=12 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-26 23:56:02] DONE scenario=CVE-2018-3760 duration_s=2010.4 n_results=2
+[2026-03-26 23:56:03] PROGRESS completed=35/70 ok=35 failed=0 oom=0
+[2026-03-26 23:56:05] START scenario=CVE-2012-2122 configs=[1, 9] seed=None
+[23:56:05] [CVE-2012-2122] start (1.2 GB)
+[23:56:07] [CVE-2012-2122] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[23:56:07] [CVE-2012-2122] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[23:56:25] [CVE-2012-2122] train done (17.9s)
+[23:57:40] [CVE-2012-2122] detect done (74.8s, 1145 recordings)
+[2026-03-26 23:57:40] RESULT scenario=CVE-2012-2122 cfg=1 dr=0.9871 cfp=1345 f1=0.1851
+[2026-03-26 23:57:40] RESULT scenario=CVE-2012-2122 cfg=9 dr=0.9871 cfp=85 f1=0.7786
+[2026-03-26 23:57:40] DONE scenario=CVE-2012-2122 duration_s=94.2 n_results=2
+[2026-03-26 23:57:40] PROGRESS completed=36/70 ok=36 failed=0 oom=0
+[2026-03-26 23:57:42] START scenario=CVE-2012-2122 configs=[2, 8, 11] seed=None
+[23:57:42] [CVE-2012-2122] start (1.2 GB)
+[23:57:43] [CVE-2012-2122] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[23:57:43] [CVE-2012-2122] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[23:57:43] [CVE-2012-2122] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[23:57:55] [CVE-2012-2122] train done (11.8s)
+[23:59:30] [CVE-2012-2122] detect done (94.9s, 1145 recordings)
+[2026-03-26 23:59:30] RESULT scenario=CVE-2012-2122 cfg=2 dr=0.9871 cfp=1440 f1=0.1751
+[2026-03-26 23:59:30] RESULT scenario=CVE-2012-2122 cfg=8 dr=0.9871 cfp=853 f1=0.2636
+[2026-03-26 23:59:30] RESULT scenario=CVE-2012-2122 cfg=11 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-26 23:59:30] DONE scenario=CVE-2012-2122 duration_s=107.5 n_results=3
+[2026-03-26 23:59:30] PROGRESS completed=37/70 ok=37 failed=0 oom=0
+[2026-03-26 23:59:33] START scenario=CVE-2012-2122 configs=[3] seed=None
+[23:59:33] [CVE-2012-2122] start (1.2 GB)
+[23:59:33] [CVE-2012-2122] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[23:59:45] [CVE-2012-2122] train done (11.7s)
+[00:00:23] [CVE-2012-2122] detect done (38.3s, 1145 recordings)
+[2026-03-27 00:00:23] RESULT scenario=CVE-2012-2122 cfg=3 dr=0.9871 cfp=173 f1=0.6362
+[2026-03-27 00:00:23] DONE scenario=CVE-2012-2122 duration_s=50.8 n_results=1
+[2026-03-27 00:00:24] PROGRESS completed=38/70 ok=38 failed=0 oom=0
+[2026-03-26 23:49:51] START scenario=CVE-2019-5418 configs=[7, 14, 15] seed=None
+[23:49:51] [CVE-2019-5418] start (2.6 GB)
+[23:49:51] [CVE-2019-5418] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 5}
+[23:49:51] [CVE-2019-5418] building config 2/3: {'ngram_length': 3, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[23:49:51] [CVE-2019-5418] building config 3/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[23:53:11] [CVE-2019-5418] train done (199.6s)
+[00:01:06] [CVE-2019-5418] detect done (475.4s, 829 recordings)
+[2026-03-27 00:01:06] RESULT scenario=CVE-2019-5418 cfg=7 dr=0.0000 cfp=3 f1=0.0000
+[2026-03-27 00:01:06] RESULT scenario=CVE-2019-5418 cfg=14 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:01:06] RESULT scenario=CVE-2019-5418 cfg=15 dr=0.0000 cfp=3 f1=0.0000
+[2026-03-27 00:01:06] DONE scenario=CVE-2019-5418 duration_s=675.6 n_results=3
+[2026-03-27 00:01:07] PROGRESS completed=39/70 ok=39 failed=0 oom=0
+[2026-03-27 00:00:26] START scenario=CVE-2012-2122 configs=[4] seed=None
+[00:00:26] [CVE-2012-2122] start (1.2 GB)
+[00:00:27] [CVE-2012-2122] building config 1/1: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[00:00:45] [CVE-2012-2122] train done (18.1s)
+[00:01:59] [CVE-2012-2122] detect done (74.0s, 1145 recordings)
+[2026-03-27 00:01:59] RESULT scenario=CVE-2012-2122 cfg=4 dr=0.5290 cfp=58 f1=0.5559
+[2026-03-27 00:01:59] DONE scenario=CVE-2012-2122 duration_s=92.9 n_results=1
+[2026-03-27 00:02:00] PROGRESS completed=40/70 ok=40 failed=0 oom=0
+[2026-03-26 23:46:09] START scenario=CVE-2019-5418 configs=[5, 10, 13] seed=None
+[23:46:09] [CVE-2019-5418] start (2.6 GB)
+[23:46:09] [CVE-2019-5418] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True}
+[23:46:09] [CVE-2019-5418] building config 2/3: {'ngram_length': 5, 'window_length': 1, 'thread_aware': True}
+[23:46:09] [CVE-2019-5418] building config 3/3: {'ngram_length': 7, 'window_length': 100, 'thread_aware': True}
+[23:51:37] [CVE-2019-5418] train done (327.5s)
+[00:03:44] [CVE-2019-5418] detect done (727.3s, 829 recordings)
+[2026-03-27 00:03:44] RESULT scenario=CVE-2019-5418 cfg=5 dr=1.0000 cfp=16 f1=0.9245
+[2026-03-27 00:03:44] RESULT scenario=CVE-2019-5418 cfg=10 dr=1.0000 cfp=15 f1=0.9289
+[2026-03-27 00:03:44] RESULT scenario=CVE-2019-5418 cfg=13 dr=1.0000 cfp=14354 f1=0.0135
+[2026-03-27 00:03:44] DONE scenario=CVE-2019-5418 duration_s=1055.4 n_results=3
+[2026-03-27 00:03:45] PROGRESS completed=41/70 ok=41 failed=0 oom=0
+[2026-03-27 00:01:09] START scenario=CVE-2012-2122 configs=[5, 10, 13] seed=None
+[00:01:09] [CVE-2012-2122] start (1.2 GB)
+[00:01:10] [CVE-2012-2122] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True}
+[00:01:10] [CVE-2012-2122] building config 2/3: {'ngram_length': 5, 'window_length': 1, 'thread_aware': True}
+[00:01:10] [CVE-2012-2122] building config 3/3: {'ngram_length': 7, 'window_length': 100, 'thread_aware': True}
+[00:02:50] [CVE-2012-2122] train done (99.9s)
+[00:06:59] [CVE-2012-2122] detect done (248.9s, 1145 recordings)
+[2026-03-27 00:06:59] RESULT scenario=CVE-2012-2122 cfg=5 dr=0.9871 cfp=3 f1=0.9839
+[2026-03-27 00:06:59] RESULT scenario=CVE-2012-2122 cfg=10 dr=0.9871 cfp=21 f1=0.9301
+[2026-03-27 00:06:59] RESULT scenario=CVE-2012-2122 cfg=13 dr=1.0000 cfp=63525 f1=0.0049
+[2026-03-27 00:06:59] DONE scenario=CVE-2012-2122 duration_s=349.6 n_results=3
+[2026-03-27 00:07:00] PROGRESS completed=42/70 ok=42 failed=0 oom=0
+[2026-03-27 00:03:47] START scenario=CVE-2012-2122 configs=[7, 14, 15] seed=None
+[00:03:47] [CVE-2012-2122] start (1.2 GB)
+[00:03:48] [CVE-2012-2122] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 5}
+[00:03:48] [CVE-2012-2122] building config 2/3: {'ngram_length': 3, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[00:03:48] [CVE-2012-2122] building config 3/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[00:04:37] [CVE-2012-2122] train done (49.1s)
+[00:07:16] [CVE-2012-2122] detect done (159.1s, 1145 recordings)
+[2026-03-27 00:07:16] RESULT scenario=CVE-2012-2122 cfg=7 dr=0.0065 cfp=13 f1=0.0118
+[2026-03-27 00:07:16] RESULT scenario=CVE-2012-2122 cfg=14 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:07:16] RESULT scenario=CVE-2012-2122 cfg=15 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:07:16] DONE scenario=CVE-2012-2122 duration_s=208.9 n_results=3
+[2026-03-27 00:07:17] PROGRESS completed=43/70 ok=43 failed=0 oom=0
+[2026-03-27 00:07:02] START scenario=Bruteforce_CWE-307 configs=[1, 9] seed=None
+[00:07:02] [Bruteforce_CWE-307] start (1.1 GB)
+[00:07:04] [Bruteforce_CWE-307] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[00:07:04] [Bruteforce_CWE-307] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[00:07:24] [Bruteforce_CWE-307] train done (19.8s)
+[00:08:36] [Bruteforce_CWE-307] detect done (72.3s, 842 recordings)
+[2026-03-27 00:08:36] RESULT scenario=Bruteforce_CWE-307 cfg=1 dr=0.9388 cfp=70 f1=0.7077
+[2026-03-27 00:08:36] RESULT scenario=Bruteforce_CWE-307 cfg=9 dr=0.9388 cfp=1 f1=0.9634
+[2026-03-27 00:08:36] DONE scenario=Bruteforce_CWE-307 duration_s=94.0 n_results=2
+[2026-03-27 00:08:36] PROGRESS completed=44/70 ok=44 failed=0 oom=0
+[2026-03-27 00:07:19] START scenario=Bruteforce_CWE-307 configs=[2, 8, 11] seed=None
+[00:07:19] [Bruteforce_CWE-307] start (1.1 GB)
+[00:07:20] [Bruteforce_CWE-307] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[00:07:20] [Bruteforce_CWE-307] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[00:07:20] [Bruteforce_CWE-307] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[00:07:32] [Bruteforce_CWE-307] train done (12.8s)
+[00:09:03] [Bruteforce_CWE-307] detect done (90.5s, 842 recordings)
+[2026-03-27 00:09:03] RESULT scenario=Bruteforce_CWE-307 cfg=2 dr=0.9388 cfp=63 f1=0.7273
+[2026-03-27 00:09:03] RESULT scenario=Bruteforce_CWE-307 cfg=8 dr=0.9388 cfp=28 f1=0.8440
+[2026-03-27 00:09:03] RESULT scenario=Bruteforce_CWE-307 cfg=11 dr=0.9388 cfp=2 f1=0.9583
+[2026-03-27 00:09:03] DONE scenario=Bruteforce_CWE-307 duration_s=104.2 n_results=3
+[2026-03-27 00:09:03] PROGRESS completed=45/70 ok=45 failed=0 oom=0
+[2026-03-27 00:08:39] START scenario=Bruteforce_CWE-307 configs=[3] seed=None
+[00:08:39] [Bruteforce_CWE-307] start (1.1 GB)
+[00:08:39] [Bruteforce_CWE-307] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[00:08:52] [Bruteforce_CWE-307] train done (12.5s)
+[00:09:28] [Bruteforce_CWE-307] detect done (35.9s, 842 recordings)
+[2026-03-27 00:09:28] RESULT scenario=Bruteforce_CWE-307 cfg=3 dr=0.9388 cfp=3 f1=0.9534
+[2026-03-27 00:09:28] DONE scenario=Bruteforce_CWE-307 duration_s=49.4 n_results=1
+[2026-03-27 00:09:28] PROGRESS completed=46/70 ok=46 failed=0 oom=0
+[2026-03-27 00:09:06] START scenario=Bruteforce_CWE-307 configs=[4] seed=None
+[00:09:06] [Bruteforce_CWE-307] start (1.1 GB)
+[00:09:06] [Bruteforce_CWE-307] building config 1/1: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[00:09:29] [Bruteforce_CWE-307] train done (23.0s)
+[00:11:06] [Bruteforce_CWE-307] detect done (96.4s, 842 recordings)
+[2026-03-27 00:11:06] RESULT scenario=Bruteforce_CWE-307 cfg=4 dr=0.0000 cfp=3 f1=0.0000
+[2026-03-27 00:11:06] DONE scenario=Bruteforce_CWE-307 duration_s=120.3 n_results=1
+[2026-03-27 00:11:06] PROGRESS completed=47/70 ok=47 failed=0 oom=0
+[2026-03-27 00:02:02] START scenario=CVE-2012-2122 configs=[6, 12] seed=None
+[00:02:02] [CVE-2012-2122] start (1.2 GB)
+[00:02:02] [CVE-2012-2122] building config 1/2: {'ngram_length': 22, 'window_length': 10, 'thread_aware': True}
+[00:02:03] [CVE-2012-2122] building config 2/2: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[00:06:08] [CVE-2012-2122] train done (245.8s)
+[00:11:16] [CVE-2012-2122] detect done (307.8s, 1145 recordings)
+[2026-03-27 00:11:16] RESULT scenario=CVE-2012-2122 cfg=6 dr=0.0000 cfp=6 f1=0.0000
+[2026-03-27 00:11:16] RESULT scenario=CVE-2012-2122 cfg=12 dr=0.0065 cfp=0 f1=0.0128
+[2026-03-27 00:11:16] DONE scenario=CVE-2012-2122 duration_s=554.4 n_results=2
+[2026-03-27 00:11:17] PROGRESS completed=48/70 ok=48 failed=0 oom=0
+[2026-03-27 00:11:19] START scenario=Bruteforce_CWE-307 configs=[7, 14, 15] seed=None
+[00:11:19] [Bruteforce_CWE-307] start (1.1 GB)
+[00:11:20] [Bruteforce_CWE-307] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 5}
+[00:11:20] [Bruteforce_CWE-307] building config 2/3: {'ngram_length': 3, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[00:11:20] [Bruteforce_CWE-307] building config 3/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[00:12:20] [Bruteforce_CWE-307] train done (59.5s)
+[00:15:44] [Bruteforce_CWE-307] detect done (204.5s, 842 recordings)
+[2026-03-27 00:15:44] RESULT scenario=Bruteforce_CWE-307 cfg=7 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:15:44] RESULT scenario=Bruteforce_CWE-307 cfg=14 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:15:44] RESULT scenario=Bruteforce_CWE-307 cfg=15 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:15:44] DONE scenario=Bruteforce_CWE-307 duration_s=264.9 n_results=3
+[2026-03-27 00:15:45] PROGRESS completed=49/70 ok=49 failed=0 oom=0
+[2026-03-27 00:15:47] START scenario=CVE-2014-0160 configs=[1, 9] seed=None
+[00:15:47] [CVE-2014-0160] start (0.8 GB)
+[00:15:47] [CVE-2014-0160] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[00:15:47] [CVE-2014-0160] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[00:16:07] [CVE-2014-0160] train done (19.1s)
+[00:16:55] [CVE-2014-0160] detect done (48.4s, 850 recordings)
+[2026-03-27 00:16:55] RESULT scenario=CVE-2014-0160 cfg=1 dr=0.9500 cfp=482 f1=0.2806
+[2026-03-27 00:16:55] RESULT scenario=CVE-2014-0160 cfg=9 dr=0.0500 cfp=40 f1=0.0690
+[2026-03-27 00:16:55] DONE scenario=CVE-2014-0160 duration_s=68.0 n_results=2
+[2026-03-27 00:16:55] PROGRESS completed=50/70 ok=50 failed=0 oom=0
+[2026-03-27 00:09:31] START scenario=Bruteforce_CWE-307 configs=[5, 10, 13] seed=None
+[00:09:31] [Bruteforce_CWE-307] start (1.1 GB)
+[00:09:31] [Bruteforce_CWE-307] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True}
+[00:09:31] [Bruteforce_CWE-307] building config 2/3: {'ngram_length': 5, 'window_length': 1, 'thread_aware': True}
+[00:09:31] [Bruteforce_CWE-307] building config 3/3: {'ngram_length': 7, 'window_length': 100, 'thread_aware': True}
+[00:11:03] [Bruteforce_CWE-307] train done (91.2s)
+[00:17:16] [Bruteforce_CWE-307] detect done (373.5s, 842 recordings)
+[2026-03-27 00:17:16] RESULT scenario=Bruteforce_CWE-307 cfg=5 dr=0.9388 cfp=1 f1=0.9634
+[2026-03-27 00:17:16] RESULT scenario=Bruteforce_CWE-307 cfg=10 dr=0.5510 cfp=2 f1=0.7013
+[2026-03-27 00:17:16] RESULT scenario=Bruteforce_CWE-307 cfg=13 dr=1.0000 cfp=46920 f1=0.0042
+[2026-03-27 00:17:16] DONE scenario=Bruteforce_CWE-307 duration_s=465.6 n_results=3
+[2026-03-27 00:17:17] PROGRESS completed=51/70 ok=51 failed=0 oom=0
+[2026-03-27 00:17:19] START scenario=CVE-2014-0160 configs=[3] seed=None
+[00:17:19] [CVE-2014-0160] start (0.8 GB)
+[00:17:19] [CVE-2014-0160] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[00:17:32] [CVE-2014-0160] train done (12.3s)
+[00:17:56] [CVE-2014-0160] detect done (24.0s, 850 recordings)
+[2026-03-27 00:17:56] RESULT scenario=CVE-2014-0160 cfg=3 dr=0.9500 cfp=43 f1=0.7983
+[2026-03-27 00:17:56] DONE scenario=CVE-2014-0160 duration_s=36.6 n_results=1
+[2026-03-27 00:17:56] PROGRESS completed=52/70 ok=52 failed=0 oom=0
+[2026-03-27 00:16:58] START scenario=CVE-2014-0160 configs=[2, 8, 11] seed=None
+[00:16:58] [CVE-2014-0160] start (0.8 GB)
+[00:16:58] [CVE-2014-0160] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[00:16:58] [CVE-2014-0160] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[00:16:58] [CVE-2014-0160] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[00:17:10] [CVE-2014-0160] train done (11.9s)
+[00:18:09] [CVE-2014-0160] detect done (58.9s, 850 recordings)
+[2026-03-27 00:18:09] RESULT scenario=CVE-2014-0160 cfg=2 dr=0.9500 cfp=456 f1=0.2919
+[2026-03-27 00:18:09] RESULT scenario=CVE-2014-0160 cfg=8 dr=0.9500 cfp=191 f1=0.4922
+[2026-03-27 00:18:09] RESULT scenario=CVE-2014-0160 cfg=11 dr=0.9500 cfp=65 f1=0.7308
+[2026-03-27 00:18:09] DONE scenario=CVE-2014-0160 duration_s=71.0 n_results=3
+[2026-03-27 00:18:09] PROGRESS completed=53/70 ok=53 failed=0 oom=0
+[2026-03-27 00:17:58] START scenario=CVE-2014-0160 configs=[4] seed=None
+[00:17:58] [CVE-2014-0160] start (0.8 GB)
+[00:17:58] [CVE-2014-0160] building config 1/1: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[00:18:20] [CVE-2014-0160] train done (21.9s)
+[00:19:24] [CVE-2014-0160] detect done (63.2s, 850 recordings)
+[2026-03-27 00:19:24] RESULT scenario=CVE-2014-0160 cfg=4 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:19:24] DONE scenario=CVE-2014-0160 duration_s=85.3 n_results=1
+[2026-03-27 00:19:24] PROGRESS completed=54/70 ok=54 failed=0 oom=0
+[2026-03-27 00:11:09] START scenario=Bruteforce_CWE-307 configs=[6, 12] seed=None
+[00:11:09] [Bruteforce_CWE-307] start (1.1 GB)
+[00:11:09] [Bruteforce_CWE-307] building config 1/2: {'ngram_length': 22, 'window_length': 10, 'thread_aware': True}
+[00:11:09] [Bruteforce_CWE-307] building config 2/2: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[00:16:11] [Bruteforce_CWE-307] train done (301.1s)
+[00:24:00] [Bruteforce_CWE-307] detect done (469.1s, 842 recordings)
+[2026-03-27 00:24:00] RESULT scenario=Bruteforce_CWE-307 cfg=6 dr=0.9388 cfp=14 f1=0.9020
+[2026-03-27 00:24:00] RESULT scenario=Bruteforce_CWE-307 cfg=12 dr=0.0000 cfp=5 f1=0.0000
+[2026-03-27 00:24:00] DONE scenario=Bruteforce_CWE-307 duration_s=771.1 n_results=2
+[2026-03-27 00:24:00] PROGRESS completed=55/70 ok=55 failed=0 oom=0
+[2026-03-27 00:18:11] START scenario=CVE-2014-0160 configs=[5, 10, 13] seed=None
+[00:18:11] [CVE-2014-0160] start (0.8 GB)
+[00:18:11] [CVE-2014-0160] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True}
+[00:18:11] [CVE-2014-0160] building config 2/3: {'ngram_length': 5, 'window_length': 1, 'thread_aware': True}
+[00:18:11] [CVE-2014-0160] building config 3/3: {'ngram_length': 7, 'window_length': 100, 'thread_aware': True}
+[00:19:51] [CVE-2014-0160] train done (99.6s)
+[00:24:50] [CVE-2014-0160] detect done (299.3s, 850 recordings)
+[2026-03-27 00:24:50] RESULT scenario=CVE-2014-0160 cfg=5 dr=0.9500 cfp=6 f1=0.9453
+[2026-03-27 00:24:50] RESULT scenario=CVE-2014-0160 cfg=10 dr=0.0500 cfp=17 f1=0.0820
+[2026-03-27 00:24:50] RESULT scenario=CVE-2014-0160 cfg=13 dr=1.0000 cfp=50426 f1=0.0040
+[2026-03-27 00:24:50] DONE scenario=CVE-2014-0160 duration_s=399.1 n_results=3
+[2026-03-27 00:24:51] PROGRESS completed=56/70 ok=56 failed=0 oom=0
+[2026-03-27 00:24:53] START scenario=CVE-2017-7529 configs=[1, 9] seed=None
+[00:24:53] [CVE-2017-7529] start (0.3 GB)
+[00:24:54] [CVE-2017-7529] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[00:24:54] [CVE-2017-7529] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[00:25:01] [CVE-2017-7529] train done (7.7s)
+[00:25:23] [CVE-2017-7529] detect done (21.4s, 907 recordings)
+[2026-03-27 00:25:23] RESULT scenario=CVE-2017-7529 cfg=1 dr=0.9885 cfp=5 f1=0.9801
+[2026-03-27 00:25:23] RESULT scenario=CVE-2017-7529 cfg=9 dr=0.9885 cfp=0 f1=0.9942
+[2026-03-27 00:25:23] DONE scenario=CVE-2017-7529 duration_s=29.5 n_results=2
+[2026-03-27 00:25:23] PROGRESS completed=57/70 ok=57 failed=0 oom=0
+[2026-03-27 00:25:25] START scenario=CVE-2017-7529 configs=[2, 8, 11] seed=None
+[00:25:25] [CVE-2017-7529] start (0.3 GB)
+[00:25:25] [CVE-2017-7529] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[00:25:26] [CVE-2017-7529] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[00:25:26] [CVE-2017-7529] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[00:25:30] [CVE-2017-7529] train done (4.9s)
+[00:25:57] [CVE-2017-7529] detect done (26.4s, 907 recordings)
+[2026-03-27 00:25:57] RESULT scenario=CVE-2017-7529 cfg=2 dr=0.9885 cfp=6 f1=0.9773
+[2026-03-27 00:25:57] RESULT scenario=CVE-2017-7529 cfg=8 dr=0.9885 cfp=6 f1=0.9773
+[2026-03-27 00:25:57] RESULT scenario=CVE-2017-7529 cfg=11 dr=0.9885 cfp=3 f1=0.9857
+[2026-03-27 00:25:57] DONE scenario=CVE-2017-7529 duration_s=31.5 n_results=3
+[2026-03-27 00:25:57] PROGRESS completed=58/70 ok=58 failed=0 oom=0
+[2026-03-27 00:26:00] START scenario=CVE-2017-7529 configs=[3] seed=None
+[00:26:00] [CVE-2017-7529] start (0.3 GB)
+[00:26:00] [CVE-2017-7529] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[00:26:05] [CVE-2017-7529] train done (5.1s)
+[00:26:15] [CVE-2017-7529] detect done (10.5s, 907 recordings)
+[2026-03-27 00:26:15] RESULT scenario=CVE-2017-7529 cfg=3 dr=0.9885 cfp=2 f1=0.9885
+[2026-03-27 00:26:15] DONE scenario=CVE-2017-7529 duration_s=15.9 n_results=1
+[2026-03-27 00:26:16] PROGRESS completed=59/70 ok=59 failed=0 oom=0
+[2026-03-27 00:26:18] START scenario=CVE-2017-7529 configs=[4] seed=None
+[00:26:18] [CVE-2017-7529] start (0.3 GB)
+[00:26:18] [CVE-2017-7529] building config 1/1: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[00:26:26] [CVE-2017-7529] train done (7.6s)
+[00:26:46] [CVE-2017-7529] detect done (20.5s, 907 recordings)
+[2026-03-27 00:26:46] RESULT scenario=CVE-2017-7529 cfg=4 dr=0.9885 cfp=0 f1=0.9942
+[2026-03-27 00:26:46] DONE scenario=CVE-2017-7529 duration_s=28.3 n_results=1
+[2026-03-27 00:26:47] PROGRESS completed=60/70 ok=60 failed=0 oom=0
+[2026-03-27 00:24:02] START scenario=CVE-2014-0160 configs=[7, 14, 15] seed=None
+[00:24:02] [CVE-2014-0160] start (0.8 GB)
+[00:24:03] [CVE-2014-0160] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 5}
+[00:24:03] [CVE-2014-0160] building config 2/3: {'ngram_length': 3, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[00:24:03] [CVE-2014-0160] building config 3/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[00:24:54] [CVE-2014-0160] train done (51.8s)
+[00:27:23] [CVE-2014-0160] detect done (148.8s, 850 recordings)
+[2026-03-27 00:27:23] RESULT scenario=CVE-2014-0160 cfg=7 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:27:23] RESULT scenario=CVE-2014-0160 cfg=14 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:27:23] RESULT scenario=CVE-2014-0160 cfg=15 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:27:23] DONE scenario=CVE-2014-0160 duration_s=200.8 n_results=3
+[2026-03-27 00:27:24] PROGRESS completed=61/70 ok=61 failed=0 oom=0
+[2026-03-27 00:26:49] START scenario=CVE-2017-7529 configs=[5, 10, 13] seed=None
+[00:26:49] [CVE-2017-7529] start (0.3 GB)
+[00:26:49] [CVE-2017-7529] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True}
+[00:26:49] [CVE-2017-7529] building config 2/3: {'ngram_length': 5, 'window_length': 1, 'thread_aware': True}
+[00:26:49] [CVE-2017-7529] building config 3/3: {'ngram_length': 7, 'window_length': 100, 'thread_aware': True}
+[00:27:11] [CVE-2017-7529] train done (22.1s)
+[00:28:06] [CVE-2017-7529] detect done (54.5s, 907 recordings)
+[2026-03-27 00:28:06] RESULT scenario=CVE-2017-7529 cfg=5 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:28:06] RESULT scenario=CVE-2017-7529 cfg=10 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:28:06] RESULT scenario=CVE-2017-7529 cfg=13 dr=1.0000 cfp=3962 f1=0.0807
+[2026-03-27 00:28:06] DONE scenario=CVE-2017-7529 duration_s=76.8 n_results=3
+[2026-03-27 00:28:06] PROGRESS completed=62/70 ok=62 failed=0 oom=0
+[2026-03-27 00:27:26] START scenario=CVE-2017-7529 configs=[6, 12] seed=None
+[00:27:26] [CVE-2017-7529] start (0.3 GB)
+[00:27:26] [CVE-2017-7529] building config 1/2: {'ngram_length': 22, 'window_length': 10, 'thread_aware': True}
+[00:27:26] [CVE-2017-7529] building config 2/2: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[00:27:49] [CVE-2017-7529] train done (22.8s)
+[00:28:38] [CVE-2017-7529] detect done (48.9s, 907 recordings)
+[2026-03-27 00:28:38] RESULT scenario=CVE-2017-7529 cfg=6 dr=0.9885 cfp=2 f1=0.9885
+[2026-03-27 00:28:38] RESULT scenario=CVE-2017-7529 cfg=12 dr=0.9885 cfp=0 f1=0.9942
+[2026-03-27 00:28:38] DONE scenario=CVE-2017-7529 duration_s=71.9 n_results=2
+[2026-03-27 00:28:39] PROGRESS completed=63/70 ok=63 failed=0 oom=0
+[2026-03-27 00:28:09] START scenario=CVE-2017-7529 configs=[7, 14, 15] seed=None
+[00:28:09] [CVE-2017-7529] start (0.3 GB)
+[00:28:09] [CVE-2017-7529] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 5}
+[00:28:09] [CVE-2017-7529] building config 2/3: {'ngram_length': 3, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[00:28:09] [CVE-2017-7529] building config 3/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[00:28:29] [CVE-2017-7529] train done (19.9s)
+[00:29:10] [CVE-2017-7529] detect done (41.2s, 907 recordings)
+[2026-03-27 00:29:10] RESULT scenario=CVE-2017-7529 cfg=7 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:29:10] RESULT scenario=CVE-2017-7529 cfg=14 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:29:10] RESULT scenario=CVE-2017-7529 cfg=15 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:29:10] DONE scenario=CVE-2017-7529 duration_s=61.3 n_results=3
+[2026-03-27 00:29:11] PROGRESS completed=64/70 ok=64 failed=0 oom=0
+[2026-03-26 23:48:47] START scenario=CVE-2019-5418 configs=[6, 12] seed=None
+[23:48:47] [CVE-2019-5418] start (2.6 GB)
+[23:48:47] [CVE-2019-5418] building config 1/2: {'ngram_length': 22, 'window_length': 10, 'thread_aware': True}
+[23:48:47] [CVE-2019-5418] building config 2/2: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[00:10:35] [CVE-2019-5418] train done (1308.1s)
+[00:29:19] [CVE-2019-5418] detect done (1123.8s, 829 recordings)
+[2026-03-27 00:29:19] RESULT scenario=CVE-2019-5418 cfg=6 dr=1.0000 cfp=7 f1=0.9655
+[2026-03-27 00:29:19] RESULT scenario=CVE-2019-5418 cfg=12 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:29:19] DONE scenario=CVE-2019-5418 duration_s=2432.5 n_results=2
+[2026-03-27 00:29:20] PROGRESS completed=65/70 ok=65 failed=0 oom=0
+[2026-03-27 00:19:26] START scenario=CVE-2014-0160 configs=[6, 12] seed=None
+[00:19:26] [CVE-2014-0160] start (0.8 GB)
+[00:19:26] [CVE-2014-0160] building config 1/2: {'ngram_length': 22, 'window_length': 10, 'thread_aware': True}
+[00:19:26] [CVE-2014-0160] building config 2/2: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[00:23:08] [CVE-2014-0160] train done (221.3s)
+[00:29:41] [CVE-2014-0160] detect done (393.4s, 850 recordings)
+[2026-03-27 00:29:41] RESULT scenario=CVE-2014-0160 cfg=6 dr=0.0000 cfp=5 f1=0.0000
+[2026-03-27 00:29:41] RESULT scenario=CVE-2014-0160 cfg=12 dr=0.0100 cfp=28 f1=0.0155
+[2026-03-27 00:29:41] DONE scenario=CVE-2014-0160 duration_s=614.9 n_results=2
+[2026-03-27 00:29:42] PROGRESS completed=66/70 ok=66 failed=0 oom=0
+[2026-03-26 20:01:59] START scenario=ZipSlip configs=[7, 14, 15] seed=None
+[20:01:59] [ZipSlip] start (45.0 GB)
+[20:01:59] [ZipSlip] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 5}
+[20:01:59] [ZipSlip] building config 2/3: {'ngram_length': 3, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[20:01:59] [ZipSlip] building config 3/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True, 'w2v_size': 2}
+[21:21:58] [ZipSlip] train done (4798.6s)
+[00:40:54] [ZipSlip] detect done (11936.3s, 813 recordings)
+[2026-03-27 00:40:54] RESULT scenario=ZipSlip cfg=7 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:40:54] RESULT scenario=ZipSlip cfg=14 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 00:40:54] RESULT scenario=ZipSlip cfg=15 dr=0.0000 cfp=10 f1=0.0000
+[2026-03-27 00:40:54] DONE scenario=ZipSlip duration_s=16735.0 n_results=3
+[2026-03-27 00:40:57] PROGRESS completed=67/70 ok=67 failed=0 oom=0
+[2026-03-26 21:12:54] START scenario=EPS_CWE-434 configs=[6, 12] seed=None
+[21:12:54] [EPS_CWE-434] start (23.0 GB)
+[21:12:54] [EPS_CWE-434] building config 1/2: {'ngram_length': 22, 'window_length': 10, 'thread_aware': True}
+[21:12:54] [EPS_CWE-434] building config 2/2: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[22:10:47] [EPS_CWE-434] train done (3472.9s)
+[04:19:39] [EPS_CWE-434] detect done (22131.8s, 821 recordings)
+[2026-03-27 04:19:39] RESULT scenario=EPS_CWE-434 cfg=6 dr=1.0000 cfp=0 f1=1.0000
+[2026-03-27 04:19:39] RESULT scenario=EPS_CWE-434 cfg=12 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 04:19:39] DONE scenario=EPS_CWE-434 duration_s=25604.8 n_results=2
+[2026-03-27 04:19:41] PROGRESS completed=68/70 ok=68 failed=0 oom=0
+[2026-03-26 20:01:59] START scenario=ZipSlip configs=[5, 10, 13] seed=None
+[20:01:59] [ZipSlip] start (45.0 GB)
+[20:01:59] [ZipSlip] building config 1/3: {'ngram_length': 7, 'window_length': 1, 'thread_aware': True}
+[20:01:59] [ZipSlip] building config 2/3: {'ngram_length': 5, 'window_length': 1, 'thread_aware': True}
+[20:01:59] [ZipSlip] building config 3/3: {'ngram_length': 7, 'window_length': 100, 'thread_aware': True}
+[21:22:39] [ZipSlip] train done (4840.1s)
+[04:41:47] [ZipSlip] detect done (26347.5s, 813 recordings)
+[2026-03-27 04:41:47] RESULT scenario=ZipSlip cfg=5 dr=0.0000 cfp=1 f1=0.0000
+[2026-03-27 04:41:47] RESULT scenario=ZipSlip cfg=10 dr=0.9694 cfp=13 f1=0.9223
+[2026-03-27 04:41:47] RESULT scenario=ZipSlip cfg=13 dr=1.0000 cfp=933491 f1=0.0002
+[2026-03-27 04:41:47] DONE scenario=ZipSlip duration_s=31187.8 n_results=3
+[2026-03-27 04:41:52] PROGRESS completed=69/70 ok=69 failed=0 oom=0
+[2026-03-26 20:01:59] START scenario=ZipSlip configs=[6, 12] seed=None
+[20:01:59] [ZipSlip] start (45.0 GB)
+[20:01:59] [ZipSlip] building config 1/2: {'ngram_length': 22, 'window_length': 10, 'thread_aware': True}
+[20:01:59] [ZipSlip] building config 2/2: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[22:44:23] [ZipSlip] train done (9743.7s)
+[12:12:29] [ZipSlip] detect done (48486.0s, 813 recordings)
+[2026-03-27 12:12:29] RESULT scenario=ZipSlip cfg=6 dr=0.2653 cfp=4 f1=0.4062
+[2026-03-27 12:12:29] RESULT scenario=ZipSlip cfg=12 dr=0.0000 cfp=1 f1=0.0000
+[2026-03-27 12:12:29] DONE scenario=ZipSlip duration_s=58229.9 n_results=2
+[2026-03-27 12:13:26] PROGRESS completed=70/70 ok=70 failed=0 oom=0
+[2026-03-27 12:13:26] POOL_DONE ok=70 failed=0 oom=0
+Built 280 permutation work-units (4 seeds × 7 groups × 10 scenarios)
+[2026-03-27 12:13:26] POOL_START total=280 pending=280 skipped=0 max_concurrent=8
+
+############################################################
+# ABLATION — 15 TI-configs × 10 scenarios × 5 seeds = 750 runs
+############################################################
+
+No baseline results — computing seed=None reference
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg01_cfg09__ZipSlip
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__ZipSlip
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg03__ZipSlip
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg04__ZipSlip
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__ZipSlip
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg06_cfg12__ZipSlip
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__ZipSlip
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg01_cfg09__EPS_CWE-434
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__EPS_CWE-434
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg03__EPS_CWE-434
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg04__EPS_CWE-434
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__EPS_CWE-434
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg06_cfg12__EPS_CWE-434
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__EPS_CWE-434
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg01_cfg09__SQL_Injection_CWE-89
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__SQL_Injection_CWE-89
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg03__SQL_Injection_CWE-89
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg04__SQL_Injection_CWE-89
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__SQL_Injection_CWE-89
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg06_cfg12__SQL_Injection_CWE-89
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__SQL_Injection_CWE-89
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg01_cfg09__PHP_CWE-434
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__PHP_CWE-434
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg03__PHP_CWE-434
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg04__PHP_CWE-434
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__PHP_CWE-434
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg06_cfg12__PHP_CWE-434
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__PHP_CWE-434
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2018-3760
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2018-3760
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg03__CVE-2018-3760
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg04__CVE-2018-3760
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2018-3760
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2018-3760
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2018-3760
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2019-5418
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2019-5418
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg03__CVE-2019-5418
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg04__CVE-2019-5418
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2019-5418
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2019-5418
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2019-5418
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2012-2122
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2012-2122
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg03__CVE-2012-2122
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg04__CVE-2012-2122
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2012-2122
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2012-2122
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2012-2122
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg01_cfg09__Bruteforce_CWE-307
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__Bruteforce_CWE-307
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg03__Bruteforce_CWE-307
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg04__Bruteforce_CWE-307
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__Bruteforce_CWE-307
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg06_cfg12__Bruteforce_CWE-307
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__Bruteforce_CWE-307
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2014-0160
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2014-0160
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg03__CVE-2014-0160
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg04__CVE-2014-0160
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2014-0160
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2014-0160
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2014-0160
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2017-7529
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2017-7529
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg03__CVE-2017-7529
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg04__CVE-2017-7529
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2017-7529
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2017-7529
+[2026-03-27 18:23:01] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2017-7529
+[2026-03-27 18:23:01] POOL_START total=70 pending=0 skipped=70 max_concurrent=8
+[2026-03-27 18:23:01] POOL_DONE message=nothing_to_do
+Built 280 permutation work-units (4 seeds × 7 groups × 10 scenarios)
+[2026-03-27 18:23:01] POOL_START total=280 pending=280 skipped=0 max_concurrent=8
+[2026-03-27 18:23:03] START scenario=CVE-2012-2122 configs=[1, 9] seed=42
+[18:23:03] [CVE-2012-2122] start (1.2 GB)
+[18:23:05] [CVE-2012-2122] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[18:23:05] [CVE-2012-2122] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[18:23:34] [CVE-2012-2122] train done (28.6s)
+[18:25:14] [CVE-2012-2122] detect done (100.8s, 1145 recordings)
+[2026-03-27 18:25:14] RESULT scenario=CVE-2012-2122 cfg=1 dr=0.9613 cfp=5087 f1=0.0553
+[2026-03-27 18:25:14] RESULT scenario=CVE-2012-2122 cfg=9 dr=0.9677 cfp=136 f1=0.6803
+[2026-03-27 18:25:14] DONE scenario=CVE-2012-2122 duration_s=130.9 n_results=2
+[2026-03-27 18:25:15] PROGRESS completed=1/280 ok=1 failed=0 oom=0
+[2026-03-27 18:23:04] START scenario=Bruteforce_CWE-307 configs=[1, 9] seed=42
+[18:23:04] [Bruteforce_CWE-307] start (1.1 GB)
+[18:23:05] [Bruteforce_CWE-307] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[18:23:05] [Bruteforce_CWE-307] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[18:23:38] [Bruteforce_CWE-307] train done (32.5s)
+[18:25:19] [Bruteforce_CWE-307] detect done (101.2s, 842 recordings)
+[2026-03-27 18:25:19] RESULT scenario=Bruteforce_CWE-307 cfg=1 dr=0.0000 cfp=63 f1=0.0000
+[2026-03-27 18:25:19] RESULT scenario=Bruteforce_CWE-307 cfg=9 dr=0.0000 cfp=3 f1=0.0000
+[2026-03-27 18:25:19] DONE scenario=Bruteforce_CWE-307 duration_s=135.4 n_results=2
+[2026-03-27 18:25:20] PROGRESS completed=2/280 ok=2 failed=0 oom=0
+[2026-03-27 18:25:22] START scenario=CVE-2017-7529 configs=[1, 9] seed=42
+[18:25:22] [CVE-2017-7529] start (0.3 GB)
+[18:25:22] [CVE-2017-7529] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[18:25:22] [CVE-2017-7529] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[18:25:34] [CVE-2017-7529] train done (12.2s)
+[18:26:02] [CVE-2017-7529] detect done (27.4s, 907 recordings)
+[2026-03-27 18:26:02] RESULT scenario=CVE-2017-7529 cfg=1 dr=0.0402 cfp=26 f1=0.0676
+[2026-03-27 18:26:02] RESULT scenario=CVE-2017-7529 cfg=9 dr=0.9885 cfp=50 f1=0.8687
+[2026-03-27 18:26:02] DONE scenario=CVE-2017-7529 duration_s=40.0 n_results=2
+[2026-03-27 18:26:02] PROGRESS completed=3/280 ok=3 failed=0 oom=0
+[2026-03-27 18:25:17] START scenario=CVE-2014-0160 configs=[1, 9] seed=42
+[18:25:17] [CVE-2014-0160] start (0.8 GB)
+[18:25:17] [CVE-2014-0160] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[18:25:17] [CVE-2014-0160] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[18:25:47] [CVE-2014-0160] train done (30.1s)
+[18:26:53] [CVE-2014-0160] detect done (65.5s, 850 recordings)
+[2026-03-27 18:26:53] RESULT scenario=CVE-2014-0160 cfg=1 dr=0.0600 cfp=3444 f1=0.0034
+[2026-03-27 18:26:53] RESULT scenario=CVE-2014-0160 cfg=9 dr=0.0200 cfp=0 f1=0.0392
+[2026-03-27 18:26:53] DONE scenario=CVE-2014-0160 duration_s=95.9 n_results=2
+[2026-03-27 18:26:54] PROGRESS completed=4/280 ok=4 failed=0 oom=0
+[2026-03-27 18:23:03] START scenario=CVE-2019-5418 configs=[1, 9] seed=42
+[18:23:03] [CVE-2019-5418] start (2.6 GB)
+[18:23:04] [CVE-2019-5418] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[18:23:04] [CVE-2019-5418] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[18:25:16] [CVE-2019-5418] train done (131.1s)
+[18:29:35] [CVE-2019-5418] detect done (259.2s, 829 recordings)
+[2026-03-27 18:29:35] RESULT scenario=CVE-2019-5418 cfg=1 dr=0.0612 cfp=1109 f1=0.0099
+[2026-03-27 18:29:35] RESULT scenario=CVE-2019-5418 cfg=9 dr=1.0000 cfp=7 f1=0.9655
+[2026-03-27 18:29:35] DONE scenario=CVE-2019-5418 duration_s=391.3 n_results=2
+[2026-03-27 18:29:35] PROGRESS completed=5/280 ok=5 failed=0 oom=0
+[2026-03-27 18:23:03] START scenario=CVE-2018-3760 configs=[1, 9] seed=42
+[18:23:03] [CVE-2018-3760] start (2.7 GB)
+[18:23:05] [CVE-2018-3760] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[18:23:05] [CVE-2018-3760] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[18:25:05] [CVE-2018-3760] train done (120.5s)
+[18:29:47] [CVE-2018-3760] detect done (281.8s, 971 recordings)
+[2026-03-27 18:29:47] RESULT scenario=CVE-2018-3760 cfg=1 dr=0.0365 cfp=734 f1=0.0114
+[2026-03-27 18:29:47] RESULT scenario=CVE-2018-3760 cfg=9 dr=1.0000 cfp=21 f1=0.9288
+[2026-03-27 18:29:47] DONE scenario=CVE-2018-3760 duration_s=403.7 n_results=2
+[2026-03-27 18:29:48] PROGRESS completed=6/280 ok=6 failed=0 oom=0
+[2026-03-27 18:23:04] START scenario=PHP_CWE-434 configs=[1, 9] seed=42
+[18:23:04] [PHP_CWE-434] start (3.9 GB)
+[18:23:04] [PHP_CWE-434] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[18:23:04] [PHP_CWE-434] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[18:25:59] [PHP_CWE-434] train done (175.3s)
+[18:32:25] [PHP_CWE-434] detect done (385.7s, 862 recordings)
+[2026-03-27 18:32:25] RESULT scenario=PHP_CWE-434 cfg=1 dr=0.8932 cfp=183 f1=0.4868
+[2026-03-27 18:32:25] RESULT scenario=PHP_CWE-434 cfg=9 dr=1.0000 cfp=122 f1=0.6280
+[2026-03-27 18:32:25] DONE scenario=PHP_CWE-434 duration_s=561.1 n_results=2
+[2026-03-27 18:32:26] PROGRESS completed=7/280 ok=7 failed=0 oom=0
+[2026-03-27 18:23:03] START scenario=SQL_Injection_CWE-89 configs=[1, 9] seed=42
+[18:23:03] [SQL_Injection_CWE-89] start (4.2 GB)
+[18:23:04] [SQL_Injection_CWE-89] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[18:23:04] [SQL_Injection_CWE-89] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[18:25:52] [SQL_Injection_CWE-89] train done (168.9s)
+[18:32:46] [SQL_Injection_CWE-89] detect done (413.3s, 828 recordings)
+[2026-03-27 18:32:46] RESULT scenario=SQL_Injection_CWE-89 cfg=1 dr=0.4400 cfp=7260 f1=0.0119
+[2026-03-27 18:32:46] RESULT scenario=SQL_Injection_CWE-89 cfg=9 dr=1.0000 cfp=70 f1=0.7407
+[2026-03-27 18:32:46] DONE scenario=SQL_Injection_CWE-89 duration_s=582.3 n_results=2
+[2026-03-27 18:32:47] PROGRESS completed=8/280 ok=8 failed=0 oom=0
+[2026-03-27 18:29:50] START scenario=PHP_CWE-434 configs=[2, 8, 11] seed=42
+[18:29:50] [PHP_CWE-434] start (3.9 GB)
+[18:29:50] [PHP_CWE-434] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[18:29:50] [PHP_CWE-434] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[18:29:50] [PHP_CWE-434] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[18:31:32] [PHP_CWE-434] train done (102.1s)
+[18:38:57] [PHP_CWE-434] detect done (444.8s, 862 recordings)
+[2026-03-27 18:38:57] RESULT scenario=PHP_CWE-434 cfg=2 dr=0.0874 cfp=8 f1=0.1500
+[2026-03-27 18:38:57] RESULT scenario=PHP_CWE-434 cfg=8 dr=0.9515 cfp=150 f1=0.5584
+[2026-03-27 18:38:57] RESULT scenario=PHP_CWE-434 cfg=11 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 18:38:57] DONE scenario=PHP_CWE-434 duration_s=547.1 n_results=3
+[2026-03-27 18:39:00] PROGRESS completed=9/280 ok=9 failed=0 oom=0
+[2026-03-27 18:32:49] START scenario=CVE-2019-5418 configs=[2, 8, 11] seed=42
+[18:32:49] [CVE-2019-5418] start (2.6 GB)
+[18:32:50] [CVE-2019-5418] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[18:32:50] [CVE-2019-5418] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[18:32:50] [CVE-2019-5418] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[18:34:08] [CVE-2019-5418] train done (77.9s)
+[18:39:23] [CVE-2019-5418] detect done (315.6s, 829 recordings)
+[2026-03-27 18:39:23] RESULT scenario=CVE-2019-5418 cfg=2 dr=0.0408 cfp=1691 f1=0.0045
+[2026-03-27 18:39:23] RESULT scenario=CVE-2019-5418 cfg=8 dr=0.0510 cfp=255 f1=0.0279
+[2026-03-27 18:39:23] RESULT scenario=CVE-2019-5418 cfg=11 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 18:39:23] DONE scenario=CVE-2019-5418 duration_s=394.0 n_results=3
+[2026-03-27 18:39:24] PROGRESS completed=10/280 ok=10 failed=0 oom=0
+[2026-03-27 18:32:28] START scenario=CVE-2018-3760 configs=[2, 8, 11] seed=42
+[18:32:28] [CVE-2018-3760] start (2.7 GB)
+[18:32:29] [CVE-2018-3760] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[18:32:29] [CVE-2018-3760] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[18:32:29] [CVE-2018-3760] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[18:33:43] [CVE-2018-3760] train done (74.0s)
+[18:39:33] [CVE-2018-3760] detect done (350.0s, 971 recordings)
+[2026-03-27 18:39:33] RESULT scenario=CVE-2018-3760 cfg=2 dr=0.0219 cfp=262 f1=0.0149
+[2026-03-27 18:39:33] RESULT scenario=CVE-2018-3760 cfg=8 dr=0.0365 cfp=48 f1=0.0526
+[2026-03-27 18:39:33] RESULT scenario=CVE-2018-3760 cfg=11 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 18:39:33] DONE scenario=CVE-2018-3760 duration_s=424.7 n_results=3
+[2026-03-27 18:39:34] PROGRESS completed=11/280 ok=11 failed=0 oom=0
+[2026-03-27 18:29:37] START scenario=SQL_Injection_CWE-89 configs=[2, 8, 11] seed=42
+[18:29:37] [SQL_Injection_CWE-89] start (4.2 GB)
+[18:29:37] [SQL_Injection_CWE-89] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[18:29:37] [SQL_Injection_CWE-89] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[18:29:37] [SQL_Injection_CWE-89] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[18:31:20] [SQL_Injection_CWE-89] train done (103.0s)
+[18:39:53] [SQL_Injection_CWE-89] detect done (512.3s, 828 recordings)
+[2026-03-27 18:39:53] RESULT scenario=SQL_Injection_CWE-89 cfg=2 dr=0.9200 cfp=4030 f1=0.0436
+[2026-03-27 18:39:53] RESULT scenario=SQL_Injection_CWE-89 cfg=8 dr=0.0200 cfp=188 f1=0.0138
+[2026-03-27 18:39:53] RESULT scenario=SQL_Injection_CWE-89 cfg=11 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 18:39:53] DONE scenario=SQL_Injection_CWE-89 duration_s=615.4 n_results=3
+[2026-03-27 18:39:56] PROGRESS completed=12/280 ok=12 failed=0 oom=0
+[2026-03-27 18:39:58] START scenario=CVE-2017-7529 configs=[2, 8, 11] seed=42
+[18:39:58] [CVE-2017-7529] start (0.3 GB)
+[18:39:58] [CVE-2017-7529] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[18:39:58] [CVE-2017-7529] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[18:39:58] [CVE-2017-7529] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[18:40:05] [CVE-2017-7529] train done (6.7s)
+[18:40:37] [CVE-2017-7529] detect done (32.6s, 907 recordings)
+[2026-03-27 18:40:37] RESULT scenario=CVE-2017-7529 cfg=2 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 18:40:37] RESULT scenario=CVE-2017-7529 cfg=8 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 18:40:37] RESULT scenario=CVE-2017-7529 cfg=11 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 18:40:37] DONE scenario=CVE-2017-7529 duration_s=39.5 n_results=3
+[2026-03-27 18:40:38] PROGRESS completed=13/280 ok=13 failed=0 oom=0
+[2026-03-27 18:39:36] START scenario=CVE-2014-0160 configs=[2, 8, 11] seed=42
+[18:39:36] [CVE-2014-0160] start (0.8 GB)
+[18:39:36] [CVE-2014-0160] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[18:39:36] [CVE-2014-0160] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[18:39:36] [CVE-2014-0160] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[18:39:55] [CVE-2014-0160] train done (18.5s)
+[18:41:13] [CVE-2014-0160] detect done (78.3s, 850 recordings)
+[2026-03-27 18:41:13] RESULT scenario=CVE-2014-0160 cfg=2 dr=0.0600 cfp=3372 f1=0.0035
+[2026-03-27 18:41:13] RESULT scenario=CVE-2014-0160 cfg=8 dr=0.0300 cfp=483 f1=0.0102
+[2026-03-27 18:41:13] RESULT scenario=CVE-2014-0160 cfg=11 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 18:41:13] DONE scenario=CVE-2014-0160 duration_s=97.0 n_results=3
+[2026-03-27 18:41:14] PROGRESS completed=14/280 ok=14 failed=0 oom=0
+[2026-03-27 18:39:02] START scenario=CVE-2012-2122 configs=[2, 8, 11] seed=42
+[18:39:02] [CVE-2012-2122] start (1.2 GB)
+[18:39:03] [CVE-2012-2122] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[18:39:03] [CVE-2012-2122] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[18:39:03] [CVE-2012-2122] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[18:39:20] [CVE-2012-2122] train done (17.4s)
+[18:41:27] [CVE-2012-2122] detect done (126.7s, 1145 recordings)
+[2026-03-27 18:41:27] RESULT scenario=CVE-2012-2122 cfg=2 dr=0.9548 cfp=11295 f1=0.0255
+[2026-03-27 18:41:27] RESULT scenario=CVE-2012-2122 cfg=8 dr=0.9355 cfp=30 f1=0.8788
+[2026-03-27 18:41:27] RESULT scenario=CVE-2012-2122 cfg=11 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 18:41:27] DONE scenario=CVE-2012-2122 duration_s=144.8 n_results=3
+[2026-03-27 18:41:27] PROGRESS completed=15/280 ok=15 failed=0 oom=0
+[2026-03-27 18:39:27] START scenario=Bruteforce_CWE-307 configs=[2, 8, 11] seed=42
+[18:39:27] [Bruteforce_CWE-307] start (1.1 GB)
+[18:39:27] [Bruteforce_CWE-307] building config 1/3: {'ngram_length': 5, 'window_length': 1000, 'thread_aware': True}
+[18:39:27] [Bruteforce_CWE-307] building config 2/3: {'ngram_length': 5, 'window_length': 100, 'thread_aware': True}
+[18:39:27] [Bruteforce_CWE-307] building config 3/3: {'ngram_length': 9, 'window_length': 10, 'thread_aware': True}
+[18:39:47] [Bruteforce_CWE-307] train done (19.2s)
+[18:41:48] [Bruteforce_CWE-307] detect done (121.3s, 842 recordings)
+[2026-03-27 18:41:48] RESULT scenario=Bruteforce_CWE-307 cfg=2 dr=0.8163 cfp=416 f1=0.2694
+[2026-03-27 18:41:48] RESULT scenario=Bruteforce_CWE-307 cfg=8 dr=0.0000 cfp=153 f1=0.0000
+[2026-03-27 18:41:48] RESULT scenario=Bruteforce_CWE-307 cfg=11 dr=0.0000 cfp=0 f1=0.0000
+[2026-03-27 18:41:48] DONE scenario=Bruteforce_CWE-307 duration_s=141.3 n_results=3
+[2026-03-27 18:41:49] PROGRESS completed=16/280 ok=16 failed=0 oom=0
+[2026-03-27 18:41:29] START scenario=SQL_Injection_CWE-89 configs=[3] seed=42
+[18:41:29] [SQL_Injection_CWE-89] start (4.2 GB)
+[18:41:30] [SQL_Injection_CWE-89] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[18:43:49] [SQL_Injection_CWE-89] train done (139.7s)
+[18:48:45] [SQL_Injection_CWE-89] detect done (295.9s, 828 recordings)
+[2026-03-27 18:48:45] RESULT scenario=SQL_Injection_CWE-89 cfg=3 dr=0.5500 cfp=309 f1=0.2371
+[2026-03-27 18:48:45] DONE scenario=SQL_Injection_CWE-89 duration_s=435.8 n_results=1
+[2026-03-27 18:48:56] PROGRESS completed=17/280 ok=17 failed=0 oom=0
+[2026-03-27 18:41:51] START scenario=PHP_CWE-434 configs=[3] seed=42
+[18:41:51] [PHP_CWE-434] start (3.9 GB)
+[18:41:51] [PHP_CWE-434] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[18:44:15] [PHP_CWE-434] train done (144.1s)
+[18:48:47] [PHP_CWE-434] detect done (271.4s, 862 recordings)
+[2026-03-27 18:48:47] RESULT scenario=PHP_CWE-434 cfg=3 dr=0.0000 cfp=5 f1=0.0000
+[2026-03-27 18:48:47] DONE scenario=PHP_CWE-434 duration_s=415.8 n_results=1
+[2026-03-27 18:48:56] PROGRESS completed=18/280 ok=18 failed=0 oom=0
+[2026-03-27 18:48:59] START scenario=CVE-2019-5418 configs=[3] seed=42
+[18:48:59] [CVE-2019-5418] start (2.6 GB)
+[18:49:00] [CVE-2019-5418] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[18:50:24] [CVE-2019-5418] train done (83.6s)
+[18:53:19] [CVE-2019-5418] detect done (175.6s, 829 recordings)
+[2026-03-27 18:53:20] RESULT scenario=CVE-2019-5418 cfg=3 dr=0.0816 cfp=3 f1=0.1468
+[2026-03-27 18:53:20] DONE scenario=CVE-2019-5418 duration_s=260.7 n_results=1
+[2026-03-27 18:53:21] PROGRESS completed=19/280 ok=19 failed=0 oom=0
+[2026-03-27 18:48:59] START scenario=CVE-2018-3760 configs=[3] seed=42
+[18:48:59] [CVE-2018-3760] start (2.7 GB)
+[18:49:01] [CVE-2018-3760] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[18:50:19] [CVE-2018-3760] train done (78.7s)
+[18:53:26] [CVE-2018-3760] detect done (186.9s, 971 recordings)
+[2026-03-27 18:53:27] RESULT scenario=CVE-2018-3760 cfg=3 dr=0.0292 cfp=6 f1=0.0544
+[2026-03-27 18:53:27] DONE scenario=CVE-2018-3760 duration_s=267.5 n_results=1
+[2026-03-27 18:53:28] PROGRESS completed=20/280 ok=20 failed=0 oom=0
+[2026-03-27 18:53:24] START scenario=CVE-2012-2122 configs=[3] seed=42
+[18:53:24] [CVE-2012-2122] start (1.2 GB)
+[18:53:25] [CVE-2012-2122] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[18:53:45] [CVE-2012-2122] train done (20.5s)
+[18:54:58] [CVE-2012-2122] detect done (72.9s, 1145 recordings)
+[2026-03-27 18:54:58] RESULT scenario=CVE-2012-2122 cfg=3 dr=0.5871 cfp=39 f1=0.6386
+[2026-03-27 18:54:58] DONE scenario=CVE-2012-2122 duration_s=94.9 n_results=1
+[2026-03-27 18:54:59] PROGRESS completed=21/280 ok=21 failed=0 oom=0
+[2026-03-27 18:53:30] START scenario=Bruteforce_CWE-307 configs=[3] seed=42
+[18:53:30] [Bruteforce_CWE-307] start (1.1 GB)
+[18:53:32] [Bruteforce_CWE-307] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[18:54:03] [Bruteforce_CWE-307] train done (31.6s)
+[18:55:19] [Bruteforce_CWE-307] detect done (76.0s, 842 recordings)
+[2026-03-27 18:55:19] RESULT scenario=Bruteforce_CWE-307 cfg=3 dr=0.6224 cfp=346 f1=0.2416
+[2026-03-27 18:55:19] DONE scenario=Bruteforce_CWE-307 duration_s=109.3 n_results=1
+[2026-03-27 18:55:22] PROGRESS completed=22/280 ok=22 failed=0 oom=0
+[2026-03-27 18:55:24] START scenario=CVE-2017-7529 configs=[3] seed=42
+[18:55:24] [CVE-2017-7529] start (0.3 GB)
+[18:55:25] [CVE-2017-7529] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[18:55:32] [CVE-2017-7529] train done (7.5s)
+[18:55:50] [CVE-2017-7529] detect done (17.9s, 907 recordings)
+[2026-03-27 18:55:50] RESULT scenario=CVE-2017-7529 cfg=3 dr=0.3046 cfp=0 f1=0.4670
+[2026-03-27 18:55:50] DONE scenario=CVE-2017-7529 duration_s=25.8 n_results=1
+[2026-03-27 18:55:51] PROGRESS completed=23/280 ok=23 failed=0 oom=0
+[2026-03-27 18:55:02] START scenario=CVE-2014-0160 configs=[3] seed=42
+[18:55:02] [CVE-2014-0160] start (0.8 GB)
+[18:55:02] [CVE-2014-0160] building config 1/1: {'ngram_length': 5, 'window_length': 10, 'thread_aware': True}
+[18:55:31] [CVE-2014-0160] train done (29.4s)
+[18:56:22] [CVE-2014-0160] detect done (50.6s, 850 recordings)
+[2026-03-27 18:56:22] RESULT scenario=CVE-2014-0160 cfg=3 dr=0.0800 cfp=1604 f1=0.0093
+[2026-03-27 18:56:22] DONE scenario=CVE-2014-0160 duration_s=80.5 n_results=1
+[2026-03-27 18:56:25] PROGRESS completed=24/280 ok=24 failed=0 oom=0
+
+############################################################
+# ABLATION — 15 TI-configs × 10 scenarios × 5 seeds = 750 runs
+############################################################
+
+No baseline results — computing seed=None reference
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg01_cfg09__ZipSlip
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__ZipSlip
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg03__ZipSlip
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg04__ZipSlip
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__ZipSlip
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg06_cfg12__ZipSlip
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__ZipSlip
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg01_cfg09__EPS_CWE-434
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__EPS_CWE-434
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg03__EPS_CWE-434
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg04__EPS_CWE-434
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__EPS_CWE-434
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg06_cfg12__EPS_CWE-434
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__EPS_CWE-434
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg01_cfg09__SQL_Injection_CWE-89
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__SQL_Injection_CWE-89
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg03__SQL_Injection_CWE-89
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg04__SQL_Injection_CWE-89
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__SQL_Injection_CWE-89
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg06_cfg12__SQL_Injection_CWE-89
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__SQL_Injection_CWE-89
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg01_cfg09__PHP_CWE-434
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__PHP_CWE-434
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg03__PHP_CWE-434
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg04__PHP_CWE-434
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__PHP_CWE-434
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg06_cfg12__PHP_CWE-434
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__PHP_CWE-434
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2018-3760
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2018-3760
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg03__CVE-2018-3760
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg04__CVE-2018-3760
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2018-3760
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2018-3760
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2018-3760
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2019-5418
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2019-5418
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg03__CVE-2019-5418
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg04__CVE-2019-5418
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2019-5418
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2019-5418
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2019-5418
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2012-2122
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2012-2122
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg03__CVE-2012-2122
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg04__CVE-2012-2122
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2012-2122
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2012-2122
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2012-2122
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg01_cfg09__Bruteforce_CWE-307
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__Bruteforce_CWE-307
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg03__Bruteforce_CWE-307
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg04__Bruteforce_CWE-307
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__Bruteforce_CWE-307
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg06_cfg12__Bruteforce_CWE-307
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__Bruteforce_CWE-307
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2014-0160
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2014-0160
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg03__CVE-2014-0160
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg04__CVE-2014-0160
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2014-0160
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2014-0160
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2014-0160
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2017-7529
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2017-7529
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg03__CVE-2017-7529
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg04__CVE-2017-7529
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2017-7529
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2017-7529
+[2026-03-27 22:25:06] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2017-7529
+[2026-03-27 22:25:06] POOL_START total=70 pending=0 skipped=70 max_concurrent=4
+[2026-03-27 22:25:06] POOL_DONE message=nothing_to_do
+Built 280 permutation work-units (4 seeds × 7 groups × 10 scenarios)
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg01_cfg09__SQL_Injection_CWE-89__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg02_cfg08_cfg11__SQL_Injection_CWE-89__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg03__SQL_Injection_CWE-89__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg01_cfg09__PHP_CWE-434__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg02_cfg08_cfg11__PHP_CWE-434__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg03__PHP_CWE-434__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg01_cfg09__CVE-2018-3760__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg02_cfg08_cfg11__CVE-2018-3760__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg03__CVE-2018-3760__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg01_cfg09__CVE-2019-5418__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg02_cfg08_cfg11__CVE-2019-5418__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg03__CVE-2019-5418__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg01_cfg09__CVE-2012-2122__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg02_cfg08_cfg11__CVE-2012-2122__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg03__CVE-2012-2122__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg01_cfg09__Bruteforce_CWE-307__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg02_cfg08_cfg11__Bruteforce_CWE-307__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg03__Bruteforce_CWE-307__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg01_cfg09__CVE-2014-0160__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg02_cfg08_cfg11__CVE-2014-0160__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg03__CVE-2014-0160__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg01_cfg09__CVE-2017-7529__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg02_cfg08_cfg11__CVE-2017-7529__seed42
+[2026-03-27 22:25:06] SKIP wuid=ablation__cfg03__CVE-2017-7529__seed42
+[2026-03-27 22:25:06] POOL_START total=280 pending=256 skipped=24 max_concurrent=4
+[2026-03-27 22:25:08] START scenario=SQL_Injection_CWE-89 configs=[4] seed=42
+[2026-03-27 22:30:07] OOM_KILLED wuid=ablation__cfg04__SQL_Injection_CWE-89__seed42
+[2026-03-27 22:30:07] PROGRESS completed=1/256 ok=0 failed=0 oom=1
+
+############################################################
+# ABLATION — 15 TI-configs × 10 scenarios × 5 seeds = 750 runs
+############################################################
+
+No baseline results — computing seed=None reference
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg01_cfg09__ZipSlip
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__ZipSlip
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg03__ZipSlip
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg04__ZipSlip
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__ZipSlip
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg06_cfg12__ZipSlip
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__ZipSlip
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg01_cfg09__EPS_CWE-434
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__EPS_CWE-434
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg03__EPS_CWE-434
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg04__EPS_CWE-434
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__EPS_CWE-434
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg06_cfg12__EPS_CWE-434
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__EPS_CWE-434
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg01_cfg09__SQL_Injection_CWE-89
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__SQL_Injection_CWE-89
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg03__SQL_Injection_CWE-89
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg04__SQL_Injection_CWE-89
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__SQL_Injection_CWE-89
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg06_cfg12__SQL_Injection_CWE-89
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__SQL_Injection_CWE-89
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg01_cfg09__PHP_CWE-434
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__PHP_CWE-434
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg03__PHP_CWE-434
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg04__PHP_CWE-434
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__PHP_CWE-434
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg06_cfg12__PHP_CWE-434
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__PHP_CWE-434
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2018-3760
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2018-3760
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg03__CVE-2018-3760
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg04__CVE-2018-3760
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2018-3760
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2018-3760
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2018-3760
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2019-5418
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2019-5418
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg03__CVE-2019-5418
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg04__CVE-2019-5418
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2019-5418
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2019-5418
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2019-5418
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2012-2122
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2012-2122
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg03__CVE-2012-2122
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg04__CVE-2012-2122
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2012-2122
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2012-2122
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2012-2122
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg01_cfg09__Bruteforce_CWE-307
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__Bruteforce_CWE-307
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg03__Bruteforce_CWE-307
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg04__Bruteforce_CWE-307
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__Bruteforce_CWE-307
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg06_cfg12__Bruteforce_CWE-307
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__Bruteforce_CWE-307
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2014-0160
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2014-0160
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg03__CVE-2014-0160
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg04__CVE-2014-0160
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2014-0160
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2014-0160
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2014-0160
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2017-7529
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2017-7529
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg03__CVE-2017-7529
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg04__CVE-2017-7529
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2017-7529
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2017-7529
+[2026-03-27 23:05:44] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2017-7529
+[2026-03-27 23:05:44] POOL_START total=70 pending=0 skipped=70 max_concurrent=2
+[2026-03-27 23:05:44] POOL_DONE message=nothing_to_do
+Built 280 permutation work-units (4 seeds × 7 groups × 10 scenarios)
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg01_cfg09__SQL_Injection_CWE-89__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg02_cfg08_cfg11__SQL_Injection_CWE-89__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg03__SQL_Injection_CWE-89__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg01_cfg09__PHP_CWE-434__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg02_cfg08_cfg11__PHP_CWE-434__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg03__PHP_CWE-434__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg01_cfg09__CVE-2018-3760__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg02_cfg08_cfg11__CVE-2018-3760__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg03__CVE-2018-3760__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg01_cfg09__CVE-2019-5418__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg02_cfg08_cfg11__CVE-2019-5418__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg03__CVE-2019-5418__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg01_cfg09__CVE-2012-2122__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg02_cfg08_cfg11__CVE-2012-2122__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg03__CVE-2012-2122__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg01_cfg09__Bruteforce_CWE-307__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg02_cfg08_cfg11__Bruteforce_CWE-307__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg03__Bruteforce_CWE-307__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg01_cfg09__CVE-2014-0160__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg02_cfg08_cfg11__CVE-2014-0160__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg03__CVE-2014-0160__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg01_cfg09__CVE-2017-7529__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg02_cfg08_cfg11__CVE-2017-7529__seed42
+[2026-03-27 23:05:44] SKIP wuid=ablation__cfg03__CVE-2017-7529__seed42
+[2026-03-27 23:05:44] POOL_START total=280 pending=256 skipped=24 max_concurrent=2
+[2026-03-27 23:05:46] START scenario=EPS_CWE-434 configs=[1, 9] seed=42
+[23:05:46] [EPS_CWE-434] start (23.0 GB)
+[23:05:46] [EPS_CWE-434] building config 1/2: {'ngram_length': 7, 'window_length': 1000, 'thread_aware': True}
+[23:05:46] [EPS_CWE-434] building config 2/2: {'ngram_length': 3, 'window_length': 10, 'thread_aware': True}
+[23:22:07] [EPS_CWE-434] train done (981.1s)
+[23:54:51] [EPS_CWE-434] detect done (1963.7s, 821 recordings)
+[2026-03-27 23:54:51] RESULT scenario=EPS_CWE-434 cfg=1 dr=0.1010 cfp=251 f1=0.0556
+[2026-03-27 23:54:51] RESULT scenario=EPS_CWE-434 cfg=9 dr=1.0000 cfp=54 f1=0.7857
+[2026-03-27 23:54:51] DONE scenario=EPS_CWE-434 duration_s=2944.9 n_results=2
+[2026-03-27 23:54:52] PROGRESS completed=1/256 ok=1 failed=0 oom=0
+[2026-03-27 23:54:54] START scenario=SQL_Injection_CWE-89 configs=[4] seed=42
+[23:54:54] [SQL_Injection_CWE-89] start (4.2 GB)
+[23:54:54] [SQL_Injection_CWE-89] building config 1/1: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[2026-03-28 00:00:41] OOM_KILLED wuid=ablation__cfg04__SQL_Injection_CWE-89__seed42
+[2026-03-28 00:00:41] PROGRESS completed=2/256 ok=1 failed=0 oom=1
+[2026-03-28 00:00:45] START scenario=PHP_CWE-434 configs=[4] seed=42
+[00:00:45] [PHP_CWE-434] start (3.9 GB)
+[00:00:45] [PHP_CWE-434] building config 1/1: {'ngram_length': 9, 'window_length': 100, 'thread_aware': True}
+[2026-03-28 00:05:42] OOM_KILLED wuid=ablation__cfg04__PHP_CWE-434__seed42
+[2026-03-28 00:05:42] PROGRESS completed=3/256 ok=1 failed=0 oom=2

@@ -1,0 +1,52 @@
+{
+  "full_score": 0.8766958676685357,
+  "mean_DR": 0.9830472539405084,
+  "mean_CFP": 34.75,
+  "config": {
+    "ngram_length": 5,
+    "thread_aware": true,
+    "window_length": 100
+  },
+  "per_scenario": {
+    "CVE-2017-7529": {
+      "detection_rate": 0.9885057471264368,
+      "cfp_normal": 1,
+      "cfp_exploits": 0
+    },
+    "CVE-2014-0160": {
+      "detection_rate": 0.95,
+      "cfp_normal": 29,
+      "cfp_exploits": 0
+    },
+    "Bruteforce_CWE-307": {
+      "detection_rate": 0.9387755102040817,
+      "cfp_normal": 1,
+      "cfp_exploits": 0
+    },
+    "CVE-2012-2122": {
+      "detection_rate": 0.9870967741935484,
+      "cfp_normal": 132,
+      "cfp_exploits": 10
+    },
+    "CVE-2019-5418": {
+      "detection_rate": 1.0,
+      "cfp_normal": 23,
+      "cfp_exploits": 0
+    },
+    "CVE-2018-3760": {
+      "detection_rate": 1.0,
+      "cfp_normal": 0,
+      "cfp_exploits": 0
+    },
+    "SQL_Injection_CWE-89": {
+      "detection_rate": 1.0,
+      "cfp_normal": 62,
+      "cfp_exploits": 3
+    },
+    "PHP_CWE-434": {
+      "detection_rate": 1.0,
+      "cfp_normal": 7,
+      "cfp_exploits": 10
+    }
+  }
+}

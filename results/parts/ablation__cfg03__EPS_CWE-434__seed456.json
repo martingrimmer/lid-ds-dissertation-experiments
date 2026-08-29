@@ -1,0 +1,25 @@
+[
+  {
+    "false_positives": 1,
+    "true_positives": 439,
+    "true_negatives": 173750794,
+    "false_negatives": 19850470,
+    "correct_alarm_count": 74,
+    "exploit_count": 99,
+    "detection_rate": 0.7474747474747475,
+    "consecutive_false_positives_normal": 1,
+    "consecutive_false_positives_exploits": 0,
+    "recall": 0.7474747474747475,
+    "precision_with_cfa": 0.9866666666666667,
+    "precision_with_syscalls": 0.9866666666666667,
+    "f1_cfa": 0.8505747126436782,
+    "scenario": "EPS_CWE-434",
+    "ngram_length": 5,
+    "window_length": 10,
+    "thread_aware": true,
+    "config_id": 3,
+    "algo": "SCG",
+    "encoding": "-",
+    "permute_seed": 456
+  }
+]

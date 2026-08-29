@@ -1,0 +1,25 @@
+[
+  {
+    "false_positives": 13,
+    "true_positives": 26,
+    "true_negatives": 345927490,
+    "false_negatives": 39044097,
+    "correct_alarm_count": 8,
+    "exploit_count": 98,
+    "detection_rate": 0.08163265306122448,
+    "consecutive_false_positives_normal": 10,
+    "consecutive_false_positives_exploits": 0,
+    "recall": 0.08163265306122448,
+    "precision_with_cfa": 0.4444444444444444,
+    "precision_with_syscalls": 0.38095238095238093,
+    "f1_cfa": 0.13793103448275862,
+    "scenario": "ZipSlip",
+    "ngram_length": 5,
+    "window_length": 10,
+    "thread_aware": true,
+    "config_id": 3,
+    "algo": "SCG",
+    "encoding": "-",
+    "permute_seed": 456
+  }
+]

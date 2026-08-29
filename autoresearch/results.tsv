@@ -1,0 +1,99 @@
+timestamp	score	mean_DR	mean_CFP	mean_F1	worst_DR	worst_CFP	runtime_seconds	stage	status	description
+2026-03-10 23:54:18	0.446565	0.983047	34.75	0.882048	0.938776	142	220.4	full	success	STIDE baseline n=5 TI+ w=100
+2026-03-10 23:59:22	0.457439	0.983047	32.25	0.870921	0.938776	74	226.4	full	success	STIDE n=7 TI+ w=100
+2026-03-11 00:25:31	0.480562	0.983047	27.5	0.884801	0.938776	64	208.5	full	success	STIDE n=7 TI+ w=75
+2026-03-11 00:29:40	0.49077	0.983047	25.625	0.890412	0.938776	60	212.7	full	success	STIDE n=7 TI+ w=60
+2026-03-11 00:48:30	0.497245	0.983047	24.5	0.893681	0.938776	60	223.6	full	success	STIDE n=7 TI+ w=60 StreamAverage
+2026-03-11 01:05:46	0.551589	0.983047	16.75	0.92193	0.938776	57	365.2	full	success	AndDecider STIDE n=7 SA w=60 + STIDE n=5 SS w=100
+2026-03-11 01:12:49	0.559172	0.983047	15.875	0.92515	0.938776	54	380.8	full	success	AndDecider STIDE n=7+n=5 SA w=60
+2026-03-11 01:34:01	0.561411	0.983047	15.625	0.926296	0.938776	56	372.3	full	success	AndDecider STIDE n=7+n=4 SA w=60
+2026-03-11 01:47:01	0.567159	0.983047	15.0	0.928242	0.938776	56	365.4	full	success	AndDecider n=7 SA w=75 + n=4 SA w=60
+2026-03-11 01:53:29	0.570716	0.983047	14.625	0.929536	0.938776	56	357.8	full	success	AndDecider n=7 SA w=100 + n=4 SA w=60
+2026-03-11 02:30:13	0.573136	0.983047	14.375	0.930243	0.938776	53	352.2	full	success	AndDecider n=7 SA w=100 + n=4 SA w=45
+2026-03-11 02:37:01	0.585855	0.983047	13.125	0.934381	0.938776	44	379.2	full	success	AndDecider n=7 SA w=100 + n=4 SA w=30
+2026-03-11 02:43:46	0.596869	0.983047	12.125	0.938157	0.938776	39	374.1	full	success	AndDecider n=7 SA w=100 + n=4 SA w=20
+2026-03-11 02:50:18	0.608757	0.983047	11.125	0.942003	0.938776	34	352.5	full	success	AndDecider n=7 SA w=100 + n=4 SA w=10
+2026-03-11 02:57:08	0.645353	0.983047	8.5	0.954128	0.938776	33	379.9	full	success	AndDecider n=7 SA w=100 + n=4 SA w=5
+2026-03-11 03:29:27	0.751394	0.751394	0.0	0.764675	0.0	0	480.2	full	success	multi-feat AND
+2026-03-11 03:40:03	0.806852	0.85462	0.375	0.862533	0.0	2	469.1	full	success	multi-feat n=5 AND n=4
+2026-03-11 03:48:28	0.836952	0.85462	0.125	0.863796	0.0	1	458.8	full	success	multi-feat n=3 AND n=4
+2026-03-11 03:56:42	0.868047	0.868047	0.0	0.8768	0.03	0	456.4	full	success	multi-feat n=2 AND n=4
+2026-03-11 04:11:43	0.932736	0.932736	0.0	0.961257	0.653061	0	476.6	full	success	multi-feat n=2 SA w=50 AND n=4 SA w=5
+2026-03-11 04:38:45	0.96845	0.96845	0.0	0.983544	0.890323	0	559.9	full	success	multi-feat n=2 SA w=40 AND n=4 SA w=5
+2026-03-11 21:31:01	0.876696	0.876696	0.0	0.887907	0.0	0	2156.2	full	success	re-eval: multi-feat n=2 SA w=40 AND n=4 SA w=5 (10 scenarios)
+2026-03-11 22:06:14	0.0	0.0	0.0	0.0	0.0	0	115.6	quick	rejected	both branches multi-feat (name+ret) n=2 SA w=40 AND n=4 SA w=5
+2026-03-11 22:32:06	0.456057	0.982469	32.428571	0.870266	0.938776	57	1201.0	eps	rejected	OrDecider: multi-feat n=2 SA w=40 OR single-feat n=4 SA w=5
+2026-03-15 01:18:13	0	0	0	0	0	0	0.0	quick	error	multi-feat n=2 SA w=40 AND n=3 SA w=3
+2026-03-15 01:22:14	0.303226	0.303226	0.0	0.317568	0.0	0	125.9	quick	rejected	multi-feat n=2 SA w=40 AND n=3 SA w=3
+2026-03-15 02:25:29	0.942728	0.942728	0.0	0.970218	0.909677	0	3756.3	full	error	3-branch AND: multi-feat n=2 SA w=40 + n=4 SA w=5 + n=7 SA w=100
+2026-03-15 03:28:55	0.942728	0.942728	0.0	0.970218	0.909677	0	3758.1	full	error	3-branch AND: multi-feat n=2 SA w=40 + n=4 SA w=5 + n=5 SA w=30
+2026-03-15 03:32:18	0.001916	0.001916	0.0	0.00381	0.0	0	136.4	quick	rejected	AND: multi-feat STIDE n=2 SA w=40 + SCG probability SA w=10
+2026-03-15 03:36:05	0.459919	0.459919	0.0	0.479108	0.0	0	186.0	full	rejected	AND: multi-feat n=2 SA w=40 + single-feat n=6 SA w=5
+2026-03-15 04:38:47	0.949394	0.949394	0.0	0.97376	0.909677	0	3727.2	full	error	AND: multi-feat n=2 SA w=40 + n=4 SA w=10
+2026-03-15 11:33:35	0.974107	0.974107	0.0	0.986564	0.909677	0	3217.1	parallel	rejected	AND: multi-feat n=2 SA w=35 + n=4 SA w=5 (tighter branch A window)
+2026-03-15 12:30:29	0.974107	0.974107	0.0	0.986564	0.909677	0	3320.5	parallel	rejected	AND: multi-feat n=2 SA w=38 + n=4 SA w=5 (compromise between w=40 and w=35)
+2026-03-15 12:32:20	0	0	0	0	0	0	27.4	parallel	rejected	AND: multi-feat n=2 SA w=40 + n=5 SA w=5 (more sensitive branch B)
+2026-03-15 12:34:58	0	0	0	0	0	0	26.6	parallel	rejected	AND: multi-feat n=2 SA w=40 + n=4 SA w=4 (tighter branch B window)
+2026-03-15 12:47:48	0.988506	0.988506	0.0	0.99422	0.988506	0	52.1	parallel	rejected	AND: multi-feat n=2 SA w=40 TI+ + n=4 SA w=5 TI- (branch B not thread-aware)
+2026-03-15 12:53:43	0.988506	0.988506	0.0	0.99422	0.988506	0	29.6	parallel	rejected	AND: multi-feat (name+flags) n=2 SA w=40 + n=4 SA w=5
+2026-03-15 12:58:35	0.988506	0.988506	0.0	0.99422	0.988506	0	53.5	parallel	rejected	AND: multi-feat n=2 SA(TI+) w=40 + n=4 SA w=5 (thread-aware StreamAverage for branch A)
+2026-03-15 13:59:08	0.876696	0.876696	0.0	0.887907	0.0	0	3432.5	parallel	success	re-eval: multi-feat n=2 SA w=40 AND n=4 SA w=5 (10 scenarios, corrected Pareto)
+2026-03-15 15:03:22	0	0	0	0	0	0	3602.9	parallel	error	AND: multi-feat n=2 SA w=35 + n=4 SA w=5 (re-run with corrected reject_score)
+2026-03-15 22:51:21	0	0	0	0	0	0	7.3	parallel	rejected	single-branch multi-feat n=2 SA w=40 (no AND)
+2026-03-15 23:26:23	0.881136	0.881136	0.0	0.899538	0.102041	0	1688.4	parallel	rejected	AND: multi-feat n=1 SA w=40 + n=4 SA w=5 (individual tuple check)
+2026-03-15 23:27:25	0	0	0	0	0	0	0.4	parallel	error	AND: multi-feat n=2 SA w=35 + n=4 SA w=5 (sandbox error on multiprocessing)
+2026-03-16 00:00:34	0.876696	0.876696	0.0	0.887907	0.0	0	1977.1	parallel	success	AND: multi-feat n=2 SA w=35 + n=4 SA w=5 (re-test with 2x speedup)
+2026-03-16 00:49:55	0.876696	0.876696	0.0	0.887907	0.0	0	2641.6	parallel	success	AND(OR(multi-feat n=2, multi-feat n=1), n=4 SA w=5) — OR for ZipSlip
+2026-03-16 00:53:28	0.988506	0.988506	0.0	0.99422	0.988506	0	27.5	parallel	rejected	AND(OR(multi-feat n=2 w=40, n=7 w=500), n=4 w=5) — n=7 for ZipSlip
+2026-03-16 00:57:26	0.988506	0.988506	0.0	0.99422	0.988506	0	27.9	parallel	rejected	AND(OR(multi-feat n=2 w=40, n=9 w=100), n=4 w=5) — n=9 fewer FPs
+2026-03-16 01:35:04	0.864399	0.878696	0.1	0.888607	0.0	1	2010.1	parallel	success	AND: multi-feat n=2 w=40 + n=4 w=10 (lenient branch B)
+2026-03-16 01:37:27	0	0	0	0	0	0	10.8	parallel	rejected	AND(multi-feat SA w=40, multi-feat SA w=200) — dual-window multi-feat
+2026-03-16 02:31:24	0.864273	0.864273	0.0	0.876095	0.0	0	3134.7	parallel	success	AND(OR(multi-feat n=2, fd-content n=1), n=4 w=5) — FileDescriptor for ZipSlip
+2026-03-16 02:34:03	0.988506	0.988506	0.0	0.99422	0.988506	0	34.1	parallel	rejected	AND(OR(multi-feat name+ret, name+flags), n=4 w=5) — flags for ZipSlip
+2026-03-16 03:10:17	0.864399	0.878696	0.1	0.888607	0.0	1	2116.3	parallel	success	AND: multi-feat n=2 w=40 + n=4 w=8 (fine-tune branch B)
+2026-03-16 03:45:24	0.876696	0.876696	0.0	0.887907	0.0	0	2078.4	parallel	success	AND: multi-feat n=2 w=40 + n=4 w=6 (binary search CFP boundary)
+2026-03-16 04:21:01	0.864399	0.878696	0.1	0.888607	0.0	1	2112.5	parallel	success	AND: multi-feat n=2 w=40 + n=4 w=7 (branch B window tuning)
+2026-03-16 05:05:26	0.876696	0.876696	0.0	0.887907	0.0	0	2541.5	parallel	success	AND: multi-feat(name+ret+mode) n=2 w=40 + n=4 w=5 (3-feature for ZipSlip)
+2026-03-16 05:09:35	0	0	0	0	0	0	11.9	parallel	rejected	SCG confidence SA w=100 standalone (exploratory)
+2026-03-16 05:11:22	0.0	0.0	0.0	0.0	0.0	0	46.3	parallel	rejected	AND(OCSVM multi-feat n=2 w=40, STIDE n=4 w=5) — continuous scores
+2026-03-16 06:07:45	0.876696	0.876696	0.0	0.887907	0.0	0	3172.8	parallel	success	AND(OR(multi-feat, SafeFileDescriptor(Content)), n=4 w=5) — FD bug fix
+2026-03-17 07:16:33	0.778957	0.966871	2.5	0.970641	0.93	7	431.1	parallel	rejected	AND: multi-feat n=2 SA w=35 + n=4 SA w=5 (re-run with corrected reject_score)
+2026-03-17 07:19:12	0.717837	0.959253	4.0	0.965559	0.93	6	88.7	parallel	rejected	AND: multi-feat n=2 SA w=35 + n=4 SA w=5 (re-run with corrected reject_score)
+2026-03-17 09:18:34	0	0	0	0	0	0	3880.5	parallel	error	AND: multi-feat n=2 SA w=35 + n=4 SA w=5 (re-run with corrected reject_score)
+2026-03-17 12:19:33	0.881136	0.881136	0.0	0.899538	0.102041	0	2347.4	parallel	rejected	AND: multi-feat n=2 SA w=35 + n=4 SA w=5 (re-run with corrected reject_score)
+2026-03-17 13:26:40	0.876696	0.876696	0.0	0.887907	0.0	0	3244.0	parallel	success	AND: multi-feat n=2 SA w=35 + n=4 SA w=5 (re-run with corrected reject_score)
+2026-03-17 17:11:53	0	0	0	0	0	0	49.1	parallel	rejected	AE ngram n=5 SA w=40
+2026-03-17 17:12:43	0	0	0	0	0	0	99.3	parallel	rejected	AND StreamMax w=40+w=5
+2026-03-17 17:14:46	0	0	0	0	0	0	222.1	parallel	rejected	FrequencyVector(100)+AE SA w=40
+2026-03-17 17:17:41	0.988506	0.988506	0	0.99422	0.988506	0	70.5	parallel	rejected	OR(AND(multi-feat n=2 w=40, n=4 w=5), AND(n=7 w=100, n=4 w=5))
+2026-03-17 17:16:33	0	0	0	0	0	0	2.0	parallel	error	AND(multi-feat name+ret+timedelta n=2 w=40, n=4 w=5)
+2026-03-17 17:58:25	0.94236	0.94236	0	0.966753	0.653061	0	2514.4	parallel	rejected	AND(multi-feat n=2 w=50, n=4 w=5) re-eval 10 scenarios
+2026-03-17 18:59:14	0.876696	0.876696	0	0.887907	0.0	0	3125.3	parallel	success	AND(multi-feat name+ret+unknownflags n=2 w=40, n=4 w=5)
+2026-03-17 19:10:15	0.988506	0.988506	0	0.99422	0.988506	0	65.0	parallel	rejected	AND(STIDE n=5 SA w=20, n=4 SA w=5)
+2026-03-17 19:10:17	0.494253	0.494253	0	0.49711	0	0	97.0	parallel	rejected	AND(multi-feat n=2 w=40, multi-feat n=4 w=5)
+2026-03-17 19:10:18	0.988506	0.988506	0	0.99422	0.988506	0	69.0	parallel	rejected	AND(STIDE n=7 SA w=50, n=4 SA w=5)
+2026-03-17 19:10:15	0	0	0	0	0	0	65.0	parallel	rejected	AND(n=7 w=100, n=4 w=3) very strict filter
+2026-03-17 19:10:15	0	0	0	0	0	0	65.0	parallel	rejected	AND(n=7 w=100, n=4 w=4) strict filter
+2026-03-17 19:10:18	0.988506	0.988506	0	0.99422	0.988506	0	69.0	parallel	rejected	AND(n=7 w=100, n=3 w=5) trigram filter
+2026-03-17 20:05:10	0.568999	0.886438	7.3	0.860839	0	0	2387.0	parallel	success	AND(n=7 w=100, n=4 w=5) re-eval 10 scenarios
+2026-03-17 20:05:10	0.473905	0.852764	11.5	0.82304	0	0	2387.0	parallel	success	AND(n=5 w=50, n=4 w=5) mid-range
+2026-03-17 20:05:10	0.82887	0.879341	0.4	0.887349	0	3	2717.9	parallel	success	AND(n=7 w=100, multi-feat n=2 w=40)
+2026-03-17 21:00:00	0.876696	0.876696	0	0.887907	0	0	3124.2	parallel	success	AND(n=7 w=100, multi-feat n=2 w=40, n=4 w=5) triple AND
+2026-03-17 21:00:00	0.851348	0.878696	0.2	0.887981	0	2	2766.9	parallel	success	AND(n=7 w=100, multi-feat n=2 w=35)
+2026-03-17 21:00:00	0.82887	0.879341	0.4	0.887349	0	3	3198.0	parallel	success	AND(n=7 w=100, multi-feat name+ret+uf n=2 w=40)
+2026-03-17 21:55:00	0.851348	0.878696	0.2	0.887981	0	2	3319.0	parallel	success	AND(n=7 w=100, multi-feat name+ret+uf n=2 w=35)
+2026-03-17 21:55:00	0.329461	0.494253	2.0	0.491429	0	4	150.0	parallel	rejected	AND(multi-feat n=2 w=40, n=4 w=5) TI=False
+2026-03-17 21:55:00	0.876696	0.876696	0.0	0.887907	0	0	3093.0	parallel	success	AND(n=7 w=100, multi-feat n=2 w=35, n=4 w=5) triple AND w=35
+2026-03-18 00:00:00	0.124	0.508	11.9	0.0	0.0	37	3600.0	parallel	success	OHE Ngram(n=2) AE(b=64) SA(w=40)
+2026-03-18 00:00:00	0	0	0	0	0	0	0.0	parallel	error	W2V(10) Ngram(n=5) AE SA(w=40) — gensim missing
+2026-03-18 00:00:00	-0.096	0.204	6.4	0.206	0.0	24	777.4	parallel	rejected	FrequencyVector(50) AE(b=64) SA(w=40)
+2026-03-18 09:46:00	0	0	0	0	0	0	4711.9	parallel	error	OHE Ngram(n=5) AE(b=32,t=1200) SA(w=40) — timeout on ZipSlip
+2026-03-18 09:46:00	-0.347	0.170	30.3	0.112	0.0	156	748.9	parallel	rejected	W2V(10) Ngram(n=5) AE SA(w=40)
+2026-03-18 09:46:00	0	0	0	0	0	0	4500.0	parallel	error	OHE Ngram(n=7) AE(b=32,t=1200) SA(w=40) — timeout on ZipSlip
+2026-08-15 15:38:28	0.876696	0.876696	0.0	0.887907	0.0	0	1296.3	parallel	success	P1-sweep p1_2: canonical best AND(name+ret n=2 w=40, name n=4 w=5)
+2026-08-15 15:53:01	0.507866	0.986438	23.3	0.910563	0.938776	88	872.5	parallel	success	P1-sweep p1_0: STIDE name-only baseline n=5 SA w=100 (diss conf 8 replica)
+2026-08-15 16:11:22	0.366123	0.74854	11.8	0.740892	0.02	31	1101.1	parallel	success	P1-sweep p1_1: AND ablation reference: branch A name-only n=2 w=40
+2026-08-15 16:37:47	0.876696	0.876696	0.0	0.887907	0.0	0	1584.7	parallel	success	P1-sweep p1_3: branch A name+ret+mode n=2 w=40
+2026-08-15 17:04:59	0.876696	0.876696	0.0	0.887907	0.0	0	1631.6	parallel	success	P1-sweep p1_4: branch A name+ret+unknownflags n=2 w=40
+2026-08-15 17:28:03	0.366123	0.74854	11.8	0.740892	0.02	31	1383.6	parallel	success	P1-sweep p1_5: branch A name+flags n=2 w=40
+2026-08-15 17:54:37	0.480778	0.480778	0.0	0.489772	0.0	0	1593.5	parallel	success	P1-sweep p1_6: branch A name+fd-content n=2 w=40

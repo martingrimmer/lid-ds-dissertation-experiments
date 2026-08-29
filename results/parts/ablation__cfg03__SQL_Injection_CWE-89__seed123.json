@@ -1,0 +1,25 @@
+[
+  {
+    "false_positives": 37,
+    "true_positives": 195,
+    "true_negatives": 28594234,
+    "false_negatives": 9144264,
+    "correct_alarm_count": 34,
+    "exploit_count": 100,
+    "detection_rate": 0.34,
+    "consecutive_false_positives_normal": 22,
+    "consecutive_false_positives_exploits": 0,
+    "recall": 0.34,
+    "precision_with_cfa": 0.6071428571428571,
+    "precision_with_syscalls": 0.4788732394366197,
+    "f1_cfa": 0.43589743589743596,
+    "scenario": "SQL_Injection_CWE-89",
+    "ngram_length": 5,
+    "window_length": 10,
+    "thread_aware": true,
+    "config_id": 3,
+    "algo": "SCG",
+    "encoding": "-",
+    "permute_seed": 123
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "score": 0.5078663506004313,
+    "mean_DR": 0.9864378031524067,
+    "mean_CFP": 23.3,
+    "description": "P1-sweep p1_0: STIDE name-only baseline n=5 SA w=100 (diss conf 8 replica)",
+    "timestamp": "2026-08-15 15:53:01"
+  },
+  {
+    "score": 0.5689987279507206,
+    "mean_DR": 0.8864381820437466,
+    "mean_CFP": 7.3,
+    "description": "AND(n=7 SA w=100, n=4 SA w=5) re-eval 10 scenarios",
+    "timestamp": "2026-03-17 20:05:10"
+  },
+  {
+    "score": 0.8288701671668735,
+    "mean_DR": 0.8793412668837979,
+    "mean_CFP": 0.4,
+    "description": "AND(n=7 SA w=100, multi-feat n=2 SA w=40)",
+    "timestamp": "2026-03-17 20:05:10"
+  },
+  {
+    "score": 0.8513484058553853,
+    "mean_DR": 0.8786958676685357,
+    "mean_CFP": 0.2,
+    "description": "AND(n=7 SA w=100, multi-feat n=2 SA w=35)",
+    "timestamp": "2026-03-17 21:55:00"
+  },
+  {
+    "score": 0.8766958676685357,
+    "mean_DR": 0.8766958676685357,
+    "mean_CFP": 0.0,
+    "description": "multi-feat n=2 SA w=40 AND n=4 SA w=5 (10 scenarios)",
+    "timestamp": "2026-03-15 13:59:08"
+  }
+]

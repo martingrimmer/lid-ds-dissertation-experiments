@@ -1,0 +1,14 @@
+Chapter-07 Ablation Status — 2026-03-29 20:00
+==============================================
+Experiment: LAUFEND (8 Workers aktiv)
+Progress: 5/134 Szenarien (3.7%) — OK:5 Failed:0 OOM:0
+Result-JSONs: 31 (ohne seedNone)
+
+Letzte 3 RESULTS:
+1. [17:58] ZipSlip: cfg=1 dr=0.0000 (0 det.) | cfg=9 dr=0.2755 f1=0.4060
+2. [17:28] CVE-2018-3760: cfg=7 dr=0.1971 | cfg=14 dr=0.0000 | cfg=15 dr=0.1898
+3. [17:09] CVE-2017-7529: cfg=7 dr=0.0115 | cfg=14 dr=0.0000 | cfg=15 dr=0.0230
+
+Letztes Finished: ZipSlip @ 17:58 (vor ~2h)
+POOL_DONE: Nein — läuft weiter.
+Telegram: BOT DEAD (404) — Alert kommt nicht durch.

@@ -1,0 +1,25 @@
+[
+  {
+    "false_positives": 0,
+    "true_positives": 8968,
+    "true_negatives": 143329933,
+    "false_negatives": 4727774,
+    "correct_alarm_count": 118,
+    "exploit_count": 118,
+    "detection_rate": 1.0,
+    "consecutive_false_positives_normal": 0,
+    "consecutive_false_positives_exploits": 0,
+    "recall": 1.0,
+    "precision_with_cfa": 1.0,
+    "precision_with_syscalls": 1.0,
+    "f1_cfa": 1.0,
+    "scenario": "PHP_CWE-434",
+    "ngram_length": 9,
+    "window_length": 100,
+    "thread_aware": true,
+    "config_id": 4,
+    "algo": "OCSVM",
+    "encoding": "OHE",
+    "dataset": "LID-DS-2021"
+  }
+]

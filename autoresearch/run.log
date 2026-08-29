@@ -1,0 +1,115 @@
+
+=== Parallel eval: 10 scenarios, reject_score=0.8567 ===
+Grid search: 10 scenarios x 1 configs = 10 runs, 4 scenario workers, reject_score=0.8567
+LID-DS 2019 detected, initializing Dataloader
+loading /data/LID-DS/LID-DS-2019/EPS_CWE-434
+LID-DS 2019 detected, initializing Dataloader
+loading /data/LID-DS/LID-DS-2019/ZipSlip
+LID-DS 2019 detected, initializing Dataloader
+loading /data/LID-DS/LID-DS-2019/CVE-2014-0160
+LID-DS 2019 detected, initializing Dataloader
+loading /data/LID-DS/LID-DS-2019/CVE-2017-7529
+  Line caching disabled (0.7 GB > 0.2 GB limit)
+  Line caching disabled (0.3 GB > 0.2 GB limit)
+  Line caching disabled (23.4 GB > 0.2 GB limit)
+  Line caching disabled (44.8 GB > 0.2 GB limit)
+[CVE-2014-0160] building config 1/1: {'thread_aware': True, 'window_length_mf': 40, 'window_length_fd': 40, 'window_length_b': 5}
+[EPS_CWE-434] building config 1/1: {'thread_aware': True, 'window_length_mf': 40, 'window_length_fd': 40, 'window_length_b': 5}
+[ZipSlip] building config 1/1: {'thread_aware': True, 'window_length_mf': 40, 'window_length_fd': 40, 'window_length_b': 5}
+[CVE-2017-7529] building config 1/1: {'thread_aware': True, 'window_length_mf': 40, 'window_length_fd': 40, 'window_length_b': 5}
+[CVE-2014-0160] loop-inverted training (1 configs, single-pass)
+[EPS_CWE-434] loop-inverted training (1 configs, single-pass)
+[ZipSlip] loop-inverted training (1 configs, single-pass)
+[CVE-2017-7529] loop-inverted training (1 configs, single-pass)
+        stide.train_set: 97
+     stide.train_set: 41135
+       stide.train_set: 102
+      stide.train_set: 5678
+     stide.train_set: 18303
+       stide.train_set: 372
+[CVE-2017-7529] done — 1 results
+LID-DS 2019 detected, initializing Dataloader
+loading /data/LID-DS/LID-DS-2019/SQL_Injection_CWE-89
+  Line caching disabled (4.2 GB > 0.2 GB limit)
+[SQL_Injection_CWE-89] building config 1/1: {'thread_aware': True, 'window_length_mf': 40, 'window_length_fd': 40, 'window_length_b': 5}
+[SQL_Injection_CWE-89] loop-inverted training (1 configs, single-pass)
+[CVE-2014-0160] done — 1 results
+LID-DS 2019 detected, initializing Dataloader
+loading /data/LID-DS/LID-DS-2019/Bruteforce_CWE-307
+  Line caching disabled (1.1 GB > 0.2 GB limit)
+[Bruteforce_CWE-307] building config 1/1: {'thread_aware': True, 'window_length_mf': 40, 'window_length_fd': 40, 'window_length_b': 5}
+[Bruteforce_CWE-307] loop-inverted training (1 configs, single-pass)
+      stide.train_set: 5899
+     stide.train_set: 18443
+       stide.train_set: 405
+      stide.train_set: 3052
+     stide.train_set: 28496
+       stide.train_set: 739
+[Bruteforce_CWE-307] done — 1 results
+LID-DS 2019 detected, initializing Dataloader
+loading /data/LID-DS/LID-DS-2019/PHP_CWE-434
+  Line caching disabled (3.9 GB > 0.2 GB limit)
+[PHP_CWE-434] building config 1/1: {'thread_aware': True, 'window_length_mf': 40, 'window_length_fd': 40, 'window_length_b': 5}
+[PHP_CWE-434] loop-inverted training (1 configs, single-pass)
+      stide.train_set: 4502
+     stide.train_set: 28300
+       stide.train_set: 913
+[SQL_Injection_CWE-89] done — 1 results
+LID-DS 2019 detected, initializing Dataloader
+loading /data/LID-DS/LID-DS-2019/CVE-2012-2122
+  Line caching disabled (1.2 GB > 0.2 GB limit)
+[CVE-2012-2122] building config 1/1: {'thread_aware': True, 'window_length_mf': 40, 'window_length_fd': 40, 'window_length_b': 5}
+[CVE-2012-2122] loop-inverted training (1 configs, single-pass)
+      stide.train_set: 1071
+      stide.train_set: 3912
+       stide.train_set: 370
+[CVE-2012-2122] done — 1 results
+LID-DS 2019 detected, initializing Dataloader
+loading /data/LID-DS/LID-DS-2019/CVE-2018-3760
+  Line caching disabled (2.7 GB > 0.2 GB limit)
+[CVE-2018-3760] building config 1/1: {'thread_aware': True, 'window_length_mf': 40, 'window_length_fd': 40, 'window_length_b': 5}
+[CVE-2018-3760] loop-inverted training (1 configs, single-pass)
+[PHP_CWE-434] done — 1 results
+LID-DS 2019 detected, initializing Dataloader
+loading /data/LID-DS/LID-DS-2019/CVE-2019-5418
+  Line caching disabled (2.6 GB > 0.2 GB limit)
+[CVE-2019-5418] building config 1/1: {'thread_aware': True, 'window_length_mf': 40, 'window_length_fd': 40, 'window_length_b': 5}
+[CVE-2019-5418] loop-inverted training (1 configs, single-pass)
+     stide.train_set: 58022
+     stide.train_set: 27378
+       stide.train_set: 476
+       stide.train_set: 525
+     stide.train_set: 21201
+       stide.train_set: 659
+       stide.train_set: 594
+     stide.train_set: 13763
+       stide.train_set: 759
+[CVE-2018-3760] done — 1 results
+[CVE-2019-5418] done — 1 results
+     stide.train_set: 37509
+     stide.train_set: 10562
+      stide.train_set: 1101
+[EPS_CWE-434] done — 1 results
+[ZipSlip] done — 1 results
+---
+score:            0.876696
+mean_DR:          0.876696
+mean_CFP:         0.000000
+mean_F1:          0.887907
+worst_DR:         0.000000
+worst_CFP:        0.000000
+runtime_seconds:  3172.8
+stage:            parallel
+status:           success
+
+Per-scenario results:
+  Bruteforce_CWE-307              DR=0.9388  CFP=  0  F1=0.9684
+  CVE-2012-2122                   DR=0.9097  CFP=  0  F1=0.9527
+  CVE-2014-0160                   DR=0.9300  CFP=  0  F1=0.9637
+  CVE-2017-7529                   DR=0.9885  CFP=  0  F1=0.9942
+  CVE-2018-3760                   DR=1.0000  CFP=  0  F1=1.0000
+  CVE-2019-5418                   DR=1.0000  CFP=  0  F1=1.0000
+  EPS_CWE-434                     DR=1.0000  CFP=  0  F1=1.0000
+  PHP_CWE-434                     DR=1.0000  CFP=  0  F1=1.0000
+  SQL_Injection_CWE-89            DR=1.0000  CFP=  0  F1=1.0000
+  ZipSlip                         DR=0.0000  CFP=  0  F1=0.0000

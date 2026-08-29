@@ -1,0 +1,101 @@
+Skipping OCSVM configs (--skip-ocsvm)
+CONFIGS_TI: 15 -> 14 configs
+CONFIGS_NO_TI: 7 -> 6 configs
+
+############################################################
+# ABLATION — 15 TI-configs × 10 scenarios × 5 seeds = 750 runs
+############################################################
+
+No baseline results — computing seed=None reference
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg01_cfg09__ZipSlip
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__ZipSlip
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg03__ZipSlip
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__ZipSlip
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg06_cfg12__ZipSlip
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__ZipSlip
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg01_cfg09__EPS_CWE-434
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__EPS_CWE-434
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg03__EPS_CWE-434
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__EPS_CWE-434
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg06_cfg12__EPS_CWE-434
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__EPS_CWE-434
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg01_cfg09__SQL_Injection_CWE-89
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__SQL_Injection_CWE-89
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg03__SQL_Injection_CWE-89
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__SQL_Injection_CWE-89
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg06_cfg12__SQL_Injection_CWE-89
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__SQL_Injection_CWE-89
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg01_cfg09__PHP_CWE-434
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__PHP_CWE-434
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg03__PHP_CWE-434
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__PHP_CWE-434
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg06_cfg12__PHP_CWE-434
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__PHP_CWE-434
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2018-3760
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2018-3760
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg03__CVE-2018-3760
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2018-3760
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2018-3760
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2018-3760
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2019-5418
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2019-5418
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg03__CVE-2019-5418
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2019-5418
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2019-5418
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2019-5418
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2012-2122
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2012-2122
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg03__CVE-2012-2122
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2012-2122
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2012-2122
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2012-2122
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg01_cfg09__Bruteforce_CWE-307
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__Bruteforce_CWE-307
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg03__Bruteforce_CWE-307
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__Bruteforce_CWE-307
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg06_cfg12__Bruteforce_CWE-307
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__Bruteforce_CWE-307
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2014-0160
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2014-0160
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg03__CVE-2014-0160
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2014-0160
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2014-0160
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2014-0160
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg01_cfg09__CVE-2017-7529
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg02_cfg08_cfg11__CVE-2017-7529
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg03__CVE-2017-7529
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg05_cfg10_cfg13__CVE-2017-7529
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg06_cfg12__CVE-2017-7529
+[2026-03-28 08:30:25] SKIP wuid=ablation_seedNone__cfg07_cfg14_cfg15__CVE-2017-7529
+[2026-03-28 08:30:25] POOL_START total=60 pending=0 skipped=60 max_concurrent=4
+[2026-03-28 08:30:25] POOL_DONE message=nothing_to_do
+Built 240 permutation work-units (4 seeds × 6 groups × 10 scenarios)
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg01_cfg09__EPS_CWE-434__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg01_cfg09__SQL_Injection_CWE-89__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg02_cfg08_cfg11__SQL_Injection_CWE-89__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg03__SQL_Injection_CWE-89__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg01_cfg09__PHP_CWE-434__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg02_cfg08_cfg11__PHP_CWE-434__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg03__PHP_CWE-434__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg01_cfg09__CVE-2018-3760__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg02_cfg08_cfg11__CVE-2018-3760__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg03__CVE-2018-3760__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg01_cfg09__CVE-2019-5418__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg02_cfg08_cfg11__CVE-2019-5418__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg03__CVE-2019-5418__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg01_cfg09__CVE-2012-2122__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg02_cfg08_cfg11__CVE-2012-2122__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg03__CVE-2012-2122__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg01_cfg09__Bruteforce_CWE-307__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg02_cfg08_cfg11__Bruteforce_CWE-307__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg03__Bruteforce_CWE-307__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg01_cfg09__CVE-2014-0160__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg02_cfg08_cfg11__CVE-2014-0160__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg03__CVE-2014-0160__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg01_cfg09__CVE-2017-7529__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg02_cfg08_cfg11__CVE-2017-7529__seed42
+[2026-03-28 08:30:25] SKIP wuid=ablation__cfg03__CVE-2017-7529__seed42
+[2026-03-28 08:30:25] POOL_START total=240 pending=215 skipped=25 max_concurrent=4
+[2026-03-28 08:30:27] START scenario=PHP_CWE-434 configs=[5, 10, 13] seed=42
+[2026-03-28 08:35:29] OOM_KILLED wuid=ablation__cfg05_cfg10_cfg13__PHP_CWE-434__seed42
+[2026-03-28 08:35:29] PROGRESS completed=1/215 ok=0 failed=0 oom=1
