@@ -1,0 +1,27 @@
+[
+ {
+  "false_positives": 37,
+  "true_positives": 16,
+  "true_negatives": 32401927,
+  "false_negatives": 2279824,
+  "correct_alarm_count": 1,
+  "exploit_count": 103,
+  "detection_rate": 0.009708737864077669,
+  "consecutive_false_positives_normal": 19,
+  "consecutive_false_positives_exploits": 0,
+  "recall": 0.009708737864077669,
+  "precision_with_cfa": 0.05,
+  "precision_with_syscalls": 0.02631578947368421,
+  "f1_cfa": 0.016260162601626015,
+  "scenario": "PHP_CWE-434",
+  "config_id": 3,
+  "algo": "SCG",
+  "encoding": "-",
+  "ngram_length": 5,
+  "window_length": 10,
+  "thread_aware": true,
+  "build_fn": "<function build_scg at 0x1179db6a0>",
+  "permute_seed": 789,
+  "runtime_seconds": 446.3
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "false_positives": 3,
+ "true_positives": 113035,
+ "true_negatives": 32519723,
+ "false_negatives": 2174909,
+ "correct_alarm_count": 103,
+ "exploit_count": 103,
+ "detection_rate": 1.0,
+ "consecutive_false_positives_normal": 2,
+ "consecutive_false_positives_exploits": 0,
+ "recall": 1.0,
+ "precision_with_cfa": 0.9809523809523809,
+ "precision_with_syscalls": 0.9716981132075472,
+ "f1_cfa": 0.9903846153846153,
+ "scenario": "PHP_CWE-434",
+ "thread_aware": true,
+ "window_length_a": 40,
+ "window_length_b": 5,
+ "p1_id": "p1_5",
+ "runtime_seconds": 141.3
+}

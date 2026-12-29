@@ -1,0 +1,21 @@
+{
+ "false_positives": 185,
+ "true_positives": 41877,
+ "true_negatives": 30032019,
+ "false_negatives": 7780303,
+ "correct_alarm_count": 100,
+ "exploit_count": 100,
+ "detection_rate": 1.0,
+ "consecutive_false_positives_normal": 30,
+ "consecutive_false_positives_exploits": 4,
+ "recall": 1.0,
+ "precision_with_cfa": 0.746268656716418,
+ "precision_with_syscalls": 0.3508771929824561,
+ "f1_cfa": 0.8547008547008548,
+ "scenario": "SQL_Injection_CWE-89",
+ "thread_aware": true,
+ "window_length_a": 40,
+ "window_length_b": 5,
+ "p1_id": "p1_1",
+ "runtime_seconds": 122.1
+}

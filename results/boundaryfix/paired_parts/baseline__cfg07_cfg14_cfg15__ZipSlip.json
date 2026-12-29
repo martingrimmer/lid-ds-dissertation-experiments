@@ -1,0 +1,200 @@
+{
+ "wuid": "baseline__cfg07_cfg14_cfg15__ZipSlip",
+ "group": "cfg07_cfg14_cfg15",
+ "algo": "AE",
+ "thread_aware": true,
+ "scenario": "ZipSlip",
+ "created": "2026-11-20 04:43:02",
+ "environment": {
+  "python": "3.12.13",
+  "platform": "darwin"
+ },
+ "results": [
+  {
+   "scenario": "ZipSlip",
+   "config_id": 7,
+   "algo": "AE",
+   "ngram_length": 7,
+   "window_length": 1,
+   "thread_aware": true,
+   "train_s": 1382.6,
+   "detect_s": 3149.5,
+   "n_recordings": 813,
+   "n_attack_recordings": 98,
+   "variants": {
+    "code": {
+     "detection_rate": 0.0,
+     "cfp": 0,
+     "cfp_normal": 0,
+     "cfp_exploits": 0,
+     "false_positives": 0,
+     "true_positives": 0,
+     "true_negatives": 363422104,
+     "false_negatives": 23402156,
+     "alarm_count": 0,
+     "exploit_count": 98
+    },
+    "warmup": {
+     "detection_rate": 0.0,
+     "cfp": 0,
+     "cfp_normal": 0,
+     "cfp_exploits": 0,
+     "false_positives": 0,
+     "true_positives": 0,
+     "true_negatives": 347590910,
+     "false_negatives": 39233350,
+     "alarm_count": 0,
+     "exploit_count": 98
+    },
+    "fixed": {
+     "detection_rate": 0.0,
+     "cfp": 0,
+     "cfp_normal": 0,
+     "cfp_exploits": 0,
+     "false_positives": 0,
+     "true_positives": 0,
+     "true_negatives": 363422104,
+     "false_negatives": 23402156,
+     "alarm_count": 0,
+     "exploit_count": 98
+    },
+    "nosoft": {
+     "detection_rate": 0.0,
+     "cfp": 0,
+     "cfp_normal": 0,
+     "cfp_exploits": 0,
+     "false_positives": 0,
+     "true_positives": 0,
+     "true_negatives": 365591103,
+     "false_negatives": 21233157,
+     "alarm_count": 0,
+     "exploit_count": 98
+    }
+   }
+  },
+  {
+   "scenario": "ZipSlip",
+   "config_id": 14,
+   "algo": "AE",
+   "ngram_length": 3,
+   "window_length": 1,
+   "thread_aware": true,
+   "train_s": 910.2,
+   "detect_s": 1307.6,
+   "n_recordings": 813,
+   "n_attack_recordings": 98,
+   "variants": {
+    "code": {
+     "detection_rate": 0.0,
+     "cfp": 0,
+     "cfp_normal": 0,
+     "cfp_exploits": 0,
+     "false_positives": 0,
+     "true_positives": 0,
+     "true_negatives": 363422104,
+     "false_negatives": 23402156,
+     "alarm_count": 0,
+     "exploit_count": 98
+    },
+    "warmup": {
+     "detection_rate": 0.0,
+     "cfp": 0,
+     "cfp_normal": 0,
+     "cfp_exploits": 0,
+     "false_positives": 0,
+     "true_positives": 0,
+     "true_negatives": 347590910,
+     "false_negatives": 39233350,
+     "alarm_count": 0,
+     "exploit_count": 98
+    },
+    "fixed": {
+     "detection_rate": 0.0,
+     "cfp": 0,
+     "cfp_normal": 0,
+     "cfp_exploits": 0,
+     "false_positives": 0,
+     "true_positives": 0,
+     "true_negatives": 363422104,
+     "false_negatives": 23402156,
+     "alarm_count": 0,
+     "exploit_count": 98
+    },
+    "nosoft": {
+     "detection_rate": 0.0,
+     "cfp": 0,
+     "cfp_normal": 0,
+     "cfp_exploits": 0,
+     "false_positives": 0,
+     "true_positives": 0,
+     "true_negatives": 365591103,
+     "false_negatives": 21233157,
+     "alarm_count": 0,
+     "exploit_count": 98
+    }
+   }
+  },
+  {
+   "scenario": "ZipSlip",
+   "config_id": 15,
+   "algo": "AE",
+   "ngram_length": 7,
+   "window_length": 1,
+   "thread_aware": true,
+   "train_s": 1253.3,
+   "detect_s": 2781.5,
+   "n_recordings": 813,
+   "n_attack_recordings": 98,
+   "variants": {
+    "code": {
+     "detection_rate": 0.0,
+     "cfp": 10,
+     "cfp_normal": 10,
+     "cfp_exploits": 0,
+     "false_positives": 26,
+     "true_positives": 0,
+     "true_negatives": 363422078,
+     "false_negatives": 23402156,
+     "alarm_count": 0,
+     "exploit_count": 98
+    },
+    "warmup": {
+     "detection_rate": 0.0,
+     "cfp": 10,
+     "cfp_normal": 10,
+     "cfp_exploits": 0,
+     "false_positives": 26,
+     "true_positives": 0,
+     "true_negatives": 347590884,
+     "false_negatives": 39233350,
+     "alarm_count": 0,
+     "exploit_count": 98
+    },
+    "fixed": {
+     "detection_rate": 0.0,
+     "cfp": 10,
+     "cfp_normal": 10,
+     "cfp_exploits": 0,
+     "false_positives": 26,
+     "true_positives": 0,
+     "true_negatives": 363422078,
+     "false_negatives": 23402156,
+     "alarm_count": 0,
+     "exploit_count": 98
+    },
+    "nosoft": {
+     "detection_rate": 0.0,
+     "cfp": 10,
+     "cfp_normal": 10,
+     "cfp_exploits": 0,
+     "false_positives": 26,
+     "true_positives": 0,
+     "true_negatives": 365591077,
+     "false_negatives": 21233157,
+     "alarm_count": 0,
+     "exploit_count": 98
+    }
+   }
+  }
+ ]
+}

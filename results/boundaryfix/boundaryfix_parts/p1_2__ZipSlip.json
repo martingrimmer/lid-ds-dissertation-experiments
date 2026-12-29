@@ -1,0 +1,21 @@
+{
+ "false_positives": 0,
+ "true_positives": 0,
+ "true_negatives": 363422104,
+ "false_negatives": 23402156,
+ "correct_alarm_count": 0,
+ "exploit_count": 98,
+ "detection_rate": 0.0,
+ "consecutive_false_positives_normal": 0,
+ "consecutive_false_positives_exploits": 0,
+ "recall": 0.0,
+ "precision_with_cfa": 0,
+ "precision_with_syscalls": 0,
+ "f1_cfa": 0,
+ "scenario": "ZipSlip",
+ "thread_aware": true,
+ "window_length_a": 40,
+ "window_length_b": 5,
+ "p1_id": "p1_2",
+ "runtime_seconds": 1471.6
+}

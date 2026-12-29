@@ -1,0 +1,140 @@
+{
+ "wuid": "baseline__cfg06_cfg12__EPS_CWE-434",
+ "group": "cfg06_cfg12",
+ "algo": "CNN",
+ "thread_aware": true,
+ "scenario": "EPS_CWE-434",
+ "created": "2026-11-20 15:49:12",
+ "environment": {
+  "python": "3.12.13",
+  "platform": "darwin"
+ },
+ "results": [
+  {
+   "scenario": "EPS_CWE-434",
+   "config_id": 6,
+   "algo": "CNN",
+   "ngram_length": 22,
+   "window_length": 10,
+   "thread_aware": true,
+   "train_s": 2238.2,
+   "detect_s": 20861.1,
+   "n_recordings": 821,
+   "n_attack_recordings": 99,
+   "variants": {
+    "code": {
+     "detection_rate": 1.0,
+     "cfp": 0,
+     "cfp_normal": 0,
+     "cfp_exploits": 0,
+     "false_positives": 0,
+     "true_positives": 3441,
+     "true_negatives": 181733374,
+     "false_negatives": 12297920,
+     "alarm_count": 99,
+     "exploit_count": 99
+    },
+    "warmup": {
+     "detection_rate": 1.0,
+     "cfp": 0,
+     "cfp_normal": 0,
+     "cfp_exploits": 0,
+     "false_positives": 0,
+     "true_positives": 3441,
+     "true_negatives": 174138843,
+     "false_negatives": 19892451,
+     "alarm_count": 99,
+     "exploit_count": 99
+    },
+    "fixed": {
+     "detection_rate": 1.0,
+     "cfp": 0,
+     "cfp_normal": 0,
+     "cfp_exploits": 0,
+     "false_positives": 0,
+     "true_positives": 3441,
+     "true_negatives": 181733374,
+     "false_negatives": 12297920,
+     "alarm_count": 99,
+     "exploit_count": 99
+    },
+    "nosoft": {
+     "detection_rate": 1.0,
+     "cfp": 3,
+     "cfp_normal": 0,
+     "cfp_exploits": 3,
+     "false_positives": 6,
+     "true_positives": 3435,
+     "true_negatives": 182759092,
+     "false_negatives": 11272202,
+     "alarm_count": 99,
+     "exploit_count": 99
+    }
+   },
+   "encoding": "OHE"
+  },
+  {
+   "scenario": "EPS_CWE-434",
+   "config_id": 12,
+   "algo": "CNN",
+   "ngram_length": 9,
+   "window_length": 100,
+   "thread_aware": true,
+   "train_s": 1252.7,
+   "detect_s": 8180.1,
+   "n_recordings": 821,
+   "n_attack_recordings": 99,
+   "variants": {
+    "code": {
+     "detection_rate": 0.0,
+     "cfp": 0,
+     "cfp_normal": 0,
+     "cfp_exploits": 0,
+     "false_positives": 0,
+     "true_positives": 0,
+     "true_negatives": 181733374,
+     "false_negatives": 12301361,
+     "alarm_count": 0,
+     "exploit_count": 99
+    },
+    "warmup": {
+     "detection_rate": 0.0,
+     "cfp": 0,
+     "cfp_normal": 0,
+     "cfp_exploits": 0,
+     "false_positives": 0,
+     "true_positives": 0,
+     "true_negatives": 174138843,
+     "false_negatives": 19895892,
+     "alarm_count": 0,
+     "exploit_count": 99
+    },
+    "fixed": {
+     "detection_rate": 0.0,
+     "cfp": 0,
+     "cfp_normal": 0,
+     "cfp_exploits": 0,
+     "false_positives": 0,
+     "true_positives": 0,
+     "true_negatives": 181733374,
+     "false_negatives": 12301361,
+     "alarm_count": 0,
+     "exploit_count": 99
+    },
+    "nosoft": {
+     "detection_rate": 0.0,
+     "cfp": 0,
+     "cfp_normal": 0,
+     "cfp_exploits": 0,
+     "false_positives": 0,
+     "true_positives": 0,
+     "true_negatives": 182759098,
+     "false_negatives": 11275637,
+     "alarm_count": 0,
+     "exploit_count": 99
+    }
+   },
+   "encoding": "OHE"
+  }
+ ]
+}

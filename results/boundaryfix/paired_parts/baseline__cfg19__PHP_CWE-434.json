@@ -1,0 +1,76 @@
+{
+ "wuid": "baseline__cfg19__PHP_CWE-434",
+ "group": "cfg19",
+ "algo": "OCSVM",
+ "thread_aware": false,
+ "scenario": "PHP_CWE-434",
+ "created": "2026-11-19 19:00:59",
+ "environment": {
+  "python": "3.12.13",
+  "platform": "darwin"
+ },
+ "results": [
+  {
+   "scenario": "PHP_CWE-434",
+   "config_id": 19,
+   "algo": "OCSVM",
+   "ngram_length": 5,
+   "window_length": 100,
+   "thread_aware": false,
+   "train_s": 139.0,
+   "detect_s": 251.5,
+   "n_recordings": 862,
+   "n_attack_recordings": 103,
+   "variants": {
+    "code": {
+     "detection_rate": 1.0,
+     "cfp": 23,
+     "cfp_normal": 3,
+     "cfp_exploits": 20,
+     "false_positives": 3119,
+     "true_positives": 103635,
+     "true_negatives": 32516607,
+     "false_negatives": 2184309,
+     "alarm_count": 103,
+     "exploit_count": 103
+    },
+    "warmup": {
+     "detection_rate": 1.0,
+     "cfp": 22,
+     "cfp_normal": 3,
+     "cfp_exploits": 19,
+     "false_positives": 2151,
+     "true_positives": 104603,
+     "true_negatives": 31169906,
+     "false_negatives": 3531010,
+     "alarm_count": 103,
+     "exploit_count": 103
+    },
+    "fixed": {
+     "detection_rate": 1.0,
+     "cfp": 23,
+     "cfp_normal": 3,
+     "cfp_exploits": 20,
+     "false_positives": 3119,
+     "true_positives": 103635,
+     "true_negatives": 32516607,
+     "false_negatives": 2184309,
+     "alarm_count": 103,
+     "exploit_count": 103
+    },
+    "nosoft": {
+     "detection_rate": 1.0,
+     "cfp": 23,
+     "cfp_normal": 3,
+     "cfp_exploits": 20,
+     "false_positives": 3119,
+     "true_positives": 103635,
+     "true_negatives": 32686565,
+     "false_negatives": 2014351,
+     "alarm_count": 103,
+     "exploit_count": 103
+    }
+   }
+  }
+ ]
+}

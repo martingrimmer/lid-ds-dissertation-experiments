@@ -1,0 +1,76 @@
+{
+ "wuid": "baseline__cfg17__Bruteforce_CWE-307",
+ "group": "cfg17",
+ "algo": "STIDE",
+ "thread_aware": false,
+ "scenario": "Bruteforce_CWE-307",
+ "created": "2026-11-19 18:26:32",
+ "environment": {
+  "python": "3.12.13",
+  "platform": "darwin"
+ },
+ "results": [
+  {
+   "scenario": "Bruteforce_CWE-307",
+   "config_id": 17,
+   "algo": "STIDE",
+   "ngram_length": 3,
+   "window_length": 10000,
+   "thread_aware": false,
+   "train_s": 4.1,
+   "detect_s": 22.2,
+   "n_recordings": 842,
+   "n_attack_recordings": 98,
+   "variants": {
+    "code": {
+     "detection_rate": 0.42857142857142855,
+     "cfp": 23,
+     "cfp_normal": 21,
+     "cfp_exploits": 2,
+     "false_positives": 56892,
+     "true_positives": 619858,
+     "true_negatives": 5551000,
+     "false_negatives": 3324370,
+     "alarm_count": 42,
+     "exploit_count": 98
+    },
+    "warmup": {
+     "detection_rate": 0.42857142857142855,
+     "cfp": 21,
+     "cfp_normal": 21,
+     "cfp_exploits": 0,
+     "false_positives": 55485,
+     "true_positives": 621265,
+     "true_negatives": 5304625,
+     "false_negatives": 3570745,
+     "alarm_count": 42,
+     "exploit_count": 98
+    },
+    "fixed": {
+     "detection_rate": 0.42857142857142855,
+     "cfp": 23,
+     "cfp_normal": 21,
+     "cfp_exploits": 2,
+     "false_positives": 56892,
+     "true_positives": 619858,
+     "true_negatives": 5551000,
+     "false_negatives": 3324370,
+     "alarm_count": 42,
+     "exploit_count": 98
+    },
+    "nosoft": {
+     "detection_rate": 0.42857142857142855,
+     "cfp": 23,
+     "cfp_normal": 21,
+     "cfp_exploits": 2,
+     "false_positives": 58200,
+     "true_positives": 618550,
+     "true_negatives": 5579844,
+     "false_negatives": 3295526,
+     "alarm_count": 42,
+     "exploit_count": 98
+    }
+   }
+  }
+ ]
+}

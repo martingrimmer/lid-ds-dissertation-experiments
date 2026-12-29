@@ -1,0 +1,76 @@
+{
+ "wuid": "baseline__cfg21__SQL_Injection_CWE-89",
+ "group": "cfg21",
+ "algo": "CNN",
+ "thread_aware": false,
+ "scenario": "SQL_Injection_CWE-89",
+ "created": "2026-11-20 01:37:48",
+ "environment": {
+  "python": "3.12.13",
+  "platform": "darwin"
+ },
+ "results": [
+  {
+   "scenario": "SQL_Injection_CWE-89",
+   "config_id": 21,
+   "algo": "CNN",
+   "ngram_length": 7,
+   "window_length": 100,
+   "thread_aware": false,
+   "train_s": 4118.7,
+   "detect_s": 2452.2,
+   "n_recordings": 828,
+   "n_attack_recordings": 100,
+   "variants": {
+    "code": {
+     "detection_rate": 1.0,
+     "cfp": 57,
+     "cfp_normal": 43,
+     "cfp_exploits": 14,
+     "false_positives": 252,
+     "true_positives": 20849,
+     "true_negatives": 30031952,
+     "false_negatives": 7801331,
+     "alarm_count": 100,
+     "exploit_count": 100
+    },
+    "warmup": {
+     "detection_rate": 1.0,
+     "cfp": 57,
+     "cfp_normal": 43,
+     "cfp_exploits": 14,
+     "false_positives": 252,
+     "true_positives": 20849,
+     "true_negatives": 28701522,
+     "false_negatives": 9131761,
+     "alarm_count": 100,
+     "exploit_count": 100
+    },
+    "fixed": {
+     "detection_rate": 1.0,
+     "cfp": 57,
+     "cfp_normal": 43,
+     "cfp_exploits": 14,
+     "false_positives": 252,
+     "true_positives": 20849,
+     "true_negatives": 30031952,
+     "false_negatives": 7801331,
+     "alarm_count": 100,
+     "exploit_count": 100
+    },
+    "nosoft": {
+     "detection_rate": 1.0,
+     "cfp": 57,
+     "cfp_normal": 43,
+     "cfp_exploits": 14,
+     "false_positives": 252,
+     "true_positives": 20849,
+     "true_negatives": 30196437,
+     "false_negatives": 7636846,
+     "alarm_count": 100,
+     "exploit_count": 100
+    }
+   }
+  }
+ ]
+}

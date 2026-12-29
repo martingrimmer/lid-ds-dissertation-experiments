@@ -1,0 +1,27 @@
+[
+ {
+  "false_positives": 36,
+  "true_positives": 36,
+  "true_negatives": 361683241,
+  "false_negatives": 23288313,
+  "correct_alarm_count": 10,
+  "exploit_count": 98,
+  "detection_rate": 0.10204081632653061,
+  "consecutive_false_positives_normal": 31,
+  "consecutive_false_positives_exploits": 1,
+  "recall": 0.10204081632653061,
+  "precision_with_cfa": 0.23809523809523808,
+  "precision_with_syscalls": 0.21739130434782608,
+  "f1_cfa": 0.14285714285714285,
+  "scenario": "ZipSlip",
+  "config_id": 3,
+  "algo": "SCG",
+  "encoding": "-",
+  "ngram_length": 5,
+  "window_length": 10,
+  "thread_aware": true,
+  "build_fn": "<function build_scg at 0x115b7b6a0>",
+  "permute_seed": 456,
+  "runtime_seconds": 33399.7
+ }
+]

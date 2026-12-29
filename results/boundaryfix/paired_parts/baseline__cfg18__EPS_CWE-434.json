@@ -1,0 +1,76 @@
+{
+ "wuid": "baseline__cfg18__EPS_CWE-434",
+ "group": "cfg18",
+ "algo": "SCG",
+ "thread_aware": false,
+ "scenario": "EPS_CWE-434",
+ "created": "2026-11-19 18:48:54",
+ "environment": {
+  "python": "3.12.13",
+  "platform": "darwin"
+ },
+ "results": [
+  {
+   "scenario": "EPS_CWE-434",
+   "config_id": 18,
+   "algo": "SCG",
+   "ngram_length": 9,
+   "window_length": 10000,
+   "thread_aware": false,
+   "train_s": 214.8,
+   "detect_s": 482.0,
+   "n_recordings": 821,
+   "n_attack_recordings": 99,
+   "variants": {
+    "code": {
+     "detection_rate": 1.0,
+     "cfp": 23,
+     "cfp_normal": 23,
+     "cfp_exploits": 0,
+     "false_positives": 2995,
+     "true_positives": 1286647,
+     "true_negatives": 181730379,
+     "false_negatives": 11014714,
+     "alarm_count": 99,
+     "exploit_count": 99
+    },
+    "warmup": {
+     "detection_rate": 1.0,
+     "cfp": 23,
+     "cfp_normal": 23,
+     "cfp_exploits": 0,
+     "false_positives": 2995,
+     "true_positives": 1286647,
+     "true_negatives": 174135848,
+     "false_negatives": 18609245,
+     "alarm_count": 99,
+     "exploit_count": 99
+    },
+    "fixed": {
+     "detection_rate": 1.0,
+     "cfp": 23,
+     "cfp_normal": 23,
+     "cfp_exploits": 0,
+     "false_positives": 2995,
+     "true_positives": 1286647,
+     "true_negatives": 181730379,
+     "false_negatives": 11014714,
+     "alarm_count": 99,
+     "exploit_count": 99
+    },
+    "nosoft": {
+     "detection_rate": 1.0,
+     "cfp": 24,
+     "cfp_normal": 23,
+     "cfp_exploits": 1,
+     "false_positives": 3266,
+     "true_positives": 1286376,
+     "true_negatives": 182755832,
+     "false_negatives": 9989261,
+     "alarm_count": 99,
+     "exploit_count": 99
+    }
+   }
+  }
+ ]
+}

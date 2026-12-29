@@ -1,0 +1,226 @@
+{
+ "seeds": [
+  42,
+  123,
+  456,
+  789
+ ],
+ "scenarios": [
+  "Bruteforce_CWE-307",
+  "CVE-2012-2122",
+  "CVE-2014-0160",
+  "CVE-2017-7529",
+  "CVE-2018-3760",
+  "CVE-2019-5418",
+  "EPS_CWE-434",
+  "PHP_CWE-434",
+  "SQL_Injection_CWE-89",
+  "ZipSlip"
+ ],
+ "configs": {
+  "1": {
+   "n_seeds_complete": 4,
+   "permuted_mean_DR": 0.5622328211579726,
+   "permuted_std_DR": 0.0338172973351471,
+   "per_seed": {
+    "42": {
+     "mean_DR": 0.5663583355391467,
+     "cfp_sum": 13043,
+     "cfp_mean": 1304.3
+    },
+    "123": {
+     "mean_DR": 0.5537511361806117,
+     "cfp_sum": 18202,
+     "cfp_mean": 1820.2
+    },
+    "456": {
+     "mean_DR": 0.5171034470224894,
+     "cfp_sum": 19792,
+     "cfp_mean": 1979.2
+    },
+    "789": {
+     "mean_DR": 0.6117183658896426,
+     "cfp_sum": 16710,
+     "cfp_mean": 1671.0
+    }
+   },
+   "baseline": {
+    "mean_DR": 0.9864378031524067,
+    "cfp_sum": 17448,
+    "cfp_mean": 1744.8,
+    "n_scenarios": 10
+   },
+   "delta_DR": 0.4242049819944341
+  },
+  "9": {
+   "n_seeds_complete": 4,
+   "permuted_mean_DR": 0.6200014982633766,
+   "permuted_std_DR": 0.045592727666739476,
+   "per_seed": {
+    "42": {
+     "mean_DR": 0.65266032553177,
+     "cfp_sum": 156,
+     "cfp_mean": 15.6
+    },
+    "123": {
+     "mean_DR": 0.5414746543778801,
+     "cfp_sum": 339,
+     "cfp_mean": 33.9
+    },
+    "456": {
+     "mean_DR": 0.6467946244126127,
+     "cfp_sum": 249,
+     "cfp_mean": 24.9
+    },
+    "789": {
+     "mean_DR": 0.6390763887312433,
+     "cfp_sum": 98,
+     "cfp_mean": 9.8
+    }
+   },
+   "baseline": {
+    "mean_DR": 0.8213937027536264,
+    "cfp_sum": 289,
+    "cfp_mean": 28.9,
+    "n_scenarios": 10
+   },
+   "delta_DR": 0.20139220449024986
+  },
+  "2": {
+   "n_seeds_complete": 4,
+   "permuted_mean_DR": 0.5413345809728325,
+   "permuted_std_DR": 0.03735449909562874,
+   "per_seed": {
+    "42": {
+     "mean_DR": 0.49863777289470035,
+     "cfp_sum": 22807,
+     "cfp_mean": 2280.7
+    },
+    "123": {
+     "mean_DR": 0.5097479037014535,
+     "cfp_sum": 19178,
+     "cfp_mean": 1917.8
+    },
+    "456": {
+     "mean_DR": 0.5775596143701482,
+     "cfp_sum": 29078,
+     "cfp_mean": 2907.8
+    },
+    "789": {
+     "mean_DR": 0.579393032925028,
+     "cfp_sum": 24267,
+     "cfp_mean": 2426.7
+    }
+   },
+   "baseline": {
+    "mean_DR": 0.9864378031524067,
+    "cfp_sum": 10448,
+    "cfp_mean": 1044.8,
+    "n_scenarios": 10
+   },
+   "delta_DR": 0.4451032221795742
+  },
+  "8": {
+   "n_seeds_complete": 4,
+   "permuted_mean_DR": 0.4434925205662251,
+   "permuted_std_DR": 0.010778425640269327,
+   "per_seed": {
+    "42": {
+     "mean_DR": 0.4601174792324783,
+     "cfp_sum": 2651,
+     "cfp_mean": 265.1
+    },
+    "123": {
+     "mean_DR": 0.44516982940999766,
+     "cfp_sum": 1867,
+     "cfp_mean": 186.7
+    },
+    "456": {
+     "mean_DR": 0.4313406599396889,
+     "cfp_sum": 2099,
+     "cfp_mean": 209.9
+    },
+    "789": {
+     "mean_DR": 0.4373421136827356,
+     "cfp_sum": 2261,
+     "cfp_mean": 226.1
+    }
+   },
+   "baseline": {
+    "mean_DR": 0.9864378031524067,
+    "cfp_sum": 2719,
+    "cfp_mean": 271.9,
+    "n_scenarios": 10
+   },
+   "delta_DR": 0.5429452825861816
+  },
+  "11": {
+   "n_seeds_complete": 4,
+   "permuted_mean_DR": 0.0,
+   "permuted_std_DR": 0.0,
+   "per_seed": {
+    "42": {
+     "mean_DR": 0.0,
+     "cfp_sum": 0,
+     "cfp_mean": 0.0
+    },
+    "123": {
+     "mean_DR": 0.0,
+     "cfp_sum": 0,
+     "cfp_mean": 0.0
+    },
+    "456": {
+     "mean_DR": 0.0,
+     "cfp_sum": 0,
+     "cfp_mean": 0.0
+    },
+    "789": {
+     "mean_DR": 0.0,
+     "cfp_sum": 0,
+     "cfp_mean": 0.0
+    }
+   },
+   "baseline": {
+    "mean_DR": 0.5871534130893737,
+    "cfp_sum": 319,
+    "cfp_mean": 31.9,
+    "n_scenarios": 10
+   },
+   "delta_DR": 0.5871534130893737
+  },
+  "3": {
+   "n_seeds_complete": 4,
+   "permuted_mean_DR": 0.2772077376754598,
+   "permuted_std_DR": 0.026727852954019124,
+   "per_seed": {
+    "42": {
+     "mean_DR": 0.28402975626969773,
+     "cfp_sum": 226,
+     "cfp_mean": 22.6
+    },
+    "123": {
+     "mean_DR": 0.31608339773343813,
+     "cfp_sum": 343,
+     "cfp_mean": 34.3
+    },
+    "456": {
+     "mean_DR": 0.2656619221567768,
+     "cfp_sum": 214,
+     "cfp_mean": 21.4
+    },
+    "789": {
+     "mean_DR": 0.24305587454192645,
+     "cfp_sum": 194,
+     "cfp_mean": 19.4
+    }
+   },
+   "baseline": {
+    "mean_DR": 0.8868834986719938,
+    "cfp_sum": 557,
+    "cfp_mean": 55.7,
+    "n_scenarios": 10
+   },
+   "delta_DR": 0.609675760996534
+  }
+ }
+}

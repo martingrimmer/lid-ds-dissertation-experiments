@@ -1,0 +1,21 @@
+{
+ "false_positives": 28,
+ "true_positives": 62360,
+ "true_negatives": 181733346,
+ "false_negatives": 12239001,
+ "correct_alarm_count": 99,
+ "exploit_count": 99,
+ "detection_rate": 1.0,
+ "consecutive_false_positives_normal": 6,
+ "consecutive_false_positives_exploits": 0,
+ "recall": 1.0,
+ "precision_with_cfa": 0.9428571428571428,
+ "precision_with_syscalls": 0.7795275590551181,
+ "f1_cfa": 0.9705882352941176,
+ "scenario": "EPS_CWE-434",
+ "thread_aware": true,
+ "window_length_a": 40,
+ "window_length_b": 5,
+ "p1_id": "p1_1",
+ "runtime_seconds": 641.0
+}
